@@ -1,0 +1,43 @@
+# Dependências e build
+node_modules
+dist
+dist-ssr
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+
+# Arquivos legados / empacotados
+portfolio-dist.zip
+repomix-output.xml
+
+# Testes e cache
+coverage
+.eslintcache
+.vite
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Variáveis de ambiente e segurança
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# Sourcemaps e backups
+*.map
+*.bak
+*.backup
+
+# Sistema operacional e editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json

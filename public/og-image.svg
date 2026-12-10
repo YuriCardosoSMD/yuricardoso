@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(167, 139, 250, 0.08)" stroke-width="1" />
+    </pattern>
+    <radialGradient id="glow" cx="80%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#110f17" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#110f17" />
+  <rect width="1200" height="630" fill="url(#grid)" />
+  <rect width="1200" height="630" fill="url(#glow)" />
+  <rect x="48" y="48" width="1104" height="534" rx="28" fill="none" stroke="rgba(167, 139, 250, 0.25)" stroke-width="2" />
+
+  <!-- Monogram badge (Russo One paths) -->
+  <rect x="96" y="108" width="96" height="96" rx="22" fill="#7c3aed" />
+  <g transform="translate(96, 108) scale(1.5)" fill="#ffffff">
+    <path d="M20.12 37.28L11.38 20.29L17.64 20.29L23.09 31.51L28.54 20.29L34.80 20.29L26.06 37.28L26.06 43.39L20.12 43.39Z" />
+    <path d="M52.63 38.60L52.63 43.06Q45.27 43.72 40.42 43.72Q37.18 43.72 35.66 42.20Q34.15 40.68 34.15 37.45L34.15 26.89Q34.15 23.42 35.71 21.85Q37.28 20.29 40.75 20.29L52.63 20.29L52.63 24.91L42.07 24.91Q40.09 24.91 40.09 26.89L40.09 37.45Q40.09 38.20 40.53 38.65Q40.98 39.10 41.67 39.10Q42.36 39.10 43.19 39.08Q44.01 39.06 44.90 39.03Q45.79 39 46.70 38.96Q47.61 38.93 49.04 38.83Q50.48 38.73 52.63 38.60Z" />
+  </g>
+
+  <text x="96" y="295" fill="#ece9f5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="68" font-weight="700" letter-spacing="-1.5">
+    Yuri Cardoso
+  </text>
+  <text x="96" y="362" fill="#a78bfa" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="34" font-weight="600">
+    Desenvolvedor Full-Stack · IA &amp; Dados
+  </text>
+  <text x="96" y="424" fill="#9d97ae" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="25">
+    Aplicações web de ponta a ponta · Fortaleza, CE
+  </text>
+
+  <rect x="96" y="484" width="320" height="44" rx="22" fill="rgba(167, 139, 250, 0.14)" stroke="rgba(167, 139, 250, 0.35)" stroke-width="1.5" />
+  <text x="122" y="513" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="20">
+    yuricardososmd.github.io
+  </text>
+</svg>

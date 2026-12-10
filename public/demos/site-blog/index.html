@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Website </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .buttonContainer button {
+    background-color: rgba(126, 43, 194, 0.85);
+    width: 100%;
+    border: none;
+    padding: 15px;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 10px;
+    box-shadow: 0 0 3px 1px rgba(126, 43, 194, 0.65);
+}
+
+.buttonContainer button:hover {
+    opacity: 0.8;
+}
+
+.button-arrow {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    margin: 5px;
+}
+
+.button-arrow .arrow {
+    background-color: indigo;
+    opacity: 0.3;
+    color: white;
+    font-size: 30px;
+    padding: 0 5px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.button-arrow .arrow:hover {
+    opacity: 1;
+}
+    </style>
+
+</head>
+<body>
+<header class="header">
+
+    <a href="#" class="logo"><span>Pocket</span>Script</a>
+
+    <nav class="navbar">
+        <a href="#banner">Home</a>
+        <a href="#posts">Minhas Postagens</a>
+        <a href="#contact">Contatos</a>
+    </nav>
+
+    <div class="icons">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Alternar tema claro e escuro" aria-pressed="false">
+            <i class="fas fa-moon" aria-hidden="true"></i>
+        </button>
+        <i class="fas fa-bars" id="menu-bars"></i>
+        <i class="fas fa-search" id="search-icon"></i> 
+    </div>
+
+    <form action="" class="search-form">
+        <input type="search" name="" placeholder="search here..." id="search-box">
+        <label for="search-box" class="fas fa-search"></label>
+    </form>
+
+</header>
+<section class="banner" id="banner">
+
+    <div class="content">
+        <h3>Explore o mundo Pop</h3>
+        <p>Bem-vindo ao nosso blog de cultura pop, onde mergulhamos nas profundezas do mundo da música, cinema, televisão, videogames, quadrinhos e tudo mais que encanta os corações dos aficionados por entretenimento. Aqui, celebramos a magia dos ícones da cultura pop e exploramos os cantos mais intrigantes do universo do entretenimento.</p>
+        <a href="#" class="btn">Nossos blogs</a>
+    </div>
+
+</section>
+<section class="container" id="posts">
+
+    <div class="posts-container">
+
+        <div class="post">
+            <img src="images/blog-1.jpg" alt="" class="image">
+            <div class="date">
+                <i class="far fa-clock"></i>
+                <span>21 de Jun de 2023</span>
+            </div>
+            <h3 class="title">Representatividade latina no Met Gala ao longo dos anos</h3>
+            <p class="text">O Met Gala é um dos eventos mais prestigiados da indústria da moda e tem sido uma plataforma para celebrar a diversidade e a criatividade ao longo dos anos. 
+            Ao longo das edições do Met Gala, inúmeros artistas, estilistas e personalidades latinas deixaram sua marca no tapete vermelho, trazendo a riqueza e o estilo cultural latino para o centro das atenções. 
+             Nomes como Oscar de la Renta, Carolina Herrera e Rei Kawakubo da Comme des Garçons são apenas alguns dos designers latino-americanos que deixaram uma marca duradoura no mundo da moda através de suas criações icônicas apresentadas no tapete vermelho do Met Gala. 
+             Cada um deles trouxe sua própria perspectiva e estilo latino para o evento, deixando uma impressão duradoura na indústria da moda e inspirando outros a abraçarem suas raízes culturais. </p>
+            <p class="text">Embora a representatividade latina no Met Gala tenha aumentado ao longo dos anos, é importante destacar que ainda há muito a ser feito para garantir a inclusão e o reconhecimento de todas as vozes latinas. 
+             A indústria da moda continua a enfrentar desafios em termos de diversidade e igualdade, e é fundamental que sejam tomadas medidas para garantir que todas as comunidades sejam representadas de maneira justa e autêntica. 
+             No entanto, é encorajador ver a crescente presença de talentos latinos no Met Gala e a maneira como eles têm contribuído para ampliar o alcance da cultura latina na esfera global da moda e do entretenimento.</p>
+            <div class="links">
+                <a href="#" class="user">
+                    <i class="far fa-user"></i>
+                    <span> Suzana</span>
+                </a>
+                <a href="#" class="icon">
+                    <i class="far fa-comment"></i>
+                    <span>(45)</span>
+                </a>
+                <a href="#" class="icon">
+                    <i class="far fa-share-square"></i>
+                    <span>(29)</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="post">
+            <img src="images/blog-2.png" alt="" class="image">
+            <div class="date">
+                <i class="far fa-clock"></i>
+                <span>21 de Jun de 2023</span>
+            </div>
+            <h3 class="title">Rivalidade feminina onde? Se eu sei que sou melhor que essa "v4d1a"</h3>
+            <p class="text">A rivalidade feminina é um tema que muitas vezes permeia as narrativas e representações femininas no cinema. No entanto, uma abordagem interessante para evitar essa rivalidade é a substituição de uma personagem feminina por um personagem masculino no novo filme live action da Barbie.</p>
+            <p class="text">Essa escolha pode proporcionar uma nova perspectiva, mostrando a importância da colaboração e do apoio mútuo entre as mulheres, em vez de alimentar a competição. Ao destacar a união e a solidariedade, o filme tem o potencial de transmitir mensagens positivas sobre o empoderamento feminino, incentivando as espectadoras a se apoiarem e celebrarem as conquistas umas das outras.</p>
+            <div class="links">
+                <a href="#" class="user">
+                    <i class="far fa-user"></i>
+                    <span>por Yuri</span>
+                </a>
+                <a href="#" class="icon">
+                    <i class="far fa-comment"></i>
+                    <span>(45)</span>
+                </a>
+                <a href="#" class="icon">
+                    <i class="far fa-share-square"></i>
+                    <span>(29)</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="post">
+            <img src="images/blog-3.jpg" alt="" class="image">
+            <div class="date">
+                <i class="far fa-clock"></i>
+                <span>21 de Jun de 2023</span>
+            </div>
+            <h3 class="title">Taylor Swift: 'Já eras tour' no Brasil</h3>
+            <p class="text">Um problema recorrente em eventos de grande demanda, como os shows da Taylor Swift, são os cambistas.
+                Cambistas são pessoas que compram ingressos em grande quantidade com o objetivo de revendê-los por preços muito mais altos, aproveitando-se da demanda e da dificuldade dos fãs em conseguir ingressos genuínos.
+                Além de ser uma atividade ilegal, os cambistas prejudicam os fãs legítimos ao inflacionar os preços dos ingressos, tornando-os inacessíveis para muitas pessoas que gostariam de assistir aos shows.
+                Ao comprar ingressos diretamente dos canais oficiais, os fãs têm uma garantia maior de que estão adquirindo ingressos válidos e autênticos.</p>
+            <p class="text">Os shows da Taylor Swift no Brasil têm sido muito aguardados e disputados, e a presença de cambistas é um desafio enfrentado pelos organizadores de eventos.
+                É importante que tanto os fãs quanto as autoridades continuem a tomar medidas para combater essa prática ilegal, garantindo que os ingressos sejam vendidos a preços justos e acessíveis para todos que desejam assistir aos shows de seus artistas favoritos.</p>
+            <div class="links">
+                <a href="#" class="user">
+                    <i class="far fa-user"></i>
+                    <span>Por Vitor</span>
+                </a>
+                <a href="#" class="icon">
+                    <i class="far fa-comment"></i>
+                    <span>(45)</span>
+                </a>
+                <a href="#" class="icon">
+                    <i class="far fa-share-square"></i>
+                    <span>(29)</span>
+                </a>
+            </div>
+        </div>
+        <div class="post">
+            <img src="images/blog-4.jpg" alt="" class="image">
+            <div class="date">
+                <i class="far fa-clock"></i>
+                <span>21 de Jun de 2023</span>
+            </div>
+            <h3 class="title">O link é 🫳🏳️‍🌈?</h3>
+            <p class="text">A teoria de que o personagem Link, da série de jogos "The Legend of Zelda", é gay é um tópico que tem gerado discussões e especulações entre os fãs.
+                É importante observar que essa teoria não tem confirmação oficial da Nintendo, a desenvolvedora dos jogos, e se baseia principalmente em interpretações subjetivas e leituras pessoais dos jogadores.
+                A origem dessa teoria remonta ao fato de que a série "The Legend of Zelda" é conhecida por suas narrativas complexas e personagens carismáticos, e muitos fãs têm explorado a possibilidade de relacionamentos além do tradicionalmente retratado entre Link e a Princesa Zelda.</p>
+            <p class="text">No entanto, até o momento, a Nintendo não explorou abertamente a sexualidade de Link ou de outros personagens principais da série "The Legend of Zelda".
+                Essas teorias e discussões mostram a importância do envolvimento e da identificação emocional dos jogadores com os personagens, independentemente de sua orientação sexual.
+                A interpretação dos personagens e suas histórias é, em última instância, uma questão pessoal e subjetiva que pode variar de jogador para jogador.</p>
+            <div class="links">
+                <a href="#" class="user">
+                    <i class="far fa-user"></i>
+                    <span>Por Sabrina</span>
+                </a>
+                <a href="#" class="icon">
+                    <i class="far fa-comment"></i>
+                    <span>(45)</span>
+                </a>
+                <a href="#" class="icon">
+                    <i class="far fa-share-square"></i>
+                    <span>(29)</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="sidebar">
+
+        <div class="box">
+            <h3 class="title">Sobre nós</h3>
+            <div class="about">
+                <img src="images/user.png" alt="">
+                <h3>Pocket Script</h3>
+                <p>Somos uma equipe da disciplina de programação web e fizemos esse blog para ganhar nota</p>
+                <div class="follow">
+                    <a href="#" class="fab fa-facebook-f"></a>
+                    <a href="#" class="fab fa-twitter"></a>
+                    <a href="#" class="fab fa-instagram"></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <h3 class="title">categorias</h3>
+            <div class="category">
+                <a href="#"> movie <span>42</span></a>
+                <a href="#"> photography <span>75</span> </a>
+                <a href="#"> music <span>22</span> </a>
+                <a href="#"> fashion <span>17</span> </a>
+                <a href="#"> games <span>48</span> </a>
+                <a href="#"> news <span>39</span> </a>
+                <a href="#"> music <span>59</span> </a>
+                <a href="#"> public <span>12</span> </a>
+                <a href="#"> business <span>32</span> </a>
+                <a href="#"> tours <span>18</span> </a>
+            </div>
+        </div>
+
+        <div class="box">
+            <h3 class="title">popular posts</h3>
+            <div class="p-post">
+                <a href="#">
+                    <h3>01.Representatividade latina no Met Gala ao longo dos anos</h3>
+                    <span><i class="far fa-clock"></i>1st may, 2021</span>
+                </a>
+                <a href="#">
+                    <h3>02.Rivalidade feminina onde? Se eu sei que sou melhor que essa "v4d1a"</h3>
+                    <span><i class="far fa-clock"></i>1st may, 2021</span>
+                </a>
+                <a href="#">
+                    <h3>03.Taylor Swift: 'Já eras tour' no Brasil</h3>
+                    <span><i class="far fa-clock"></i>1st may, 2021</span>
+                </a>
+                <a href="#">
+                    <h3>03.O Link é 🫳🏳️‍🌈?</h3>
+                    <span><i class="far fa-clock"></i>1st may, 2021</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="box">
+            <h3 class="title">popular tags</h3>
+            <div class="tags">
+                <a href="#">Movies</a>
+                <a href="#">Photo</a>
+                <a href="#">Music</a>
+                <a href="#">K-pop</a>
+                <a href="#">Games</a>
+                <a href="#">Moda</a>
+                <a href="#">Genshin Impact</a>
+                <a href="#">Blackpink</a>
+                <a href="#">Taylor Swift</a>
+                <a href="#">LoL</a>
+                <a href="#">Beyonce</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<section class="contact" id="contact">
+
+    <form action="">
+        <h3>Contate-nos</h3>
+        <div class="inputBox">
+            <input type="text" placeholder="nome">
+            <input type="email" placeholder="e-mail">
+        </div>
+        <div class="inputBox">
+            <input type="número" placeholder="número">
+            <input type="text" placeholder="assunto">
+        </div>
+        <textarea name="" placeholder="mensagem" id="" cols="30" rows="10"></textarea>
+        <input type="submit" value="enviar" class="btn">
+    </form>
+
+</section>
+<section class="footer">
+
+    <div class="follow">
+        <a href="#" class="fab fa-facebook-f"></a>
+        <a href="#" class="fab fa-twitter"></a>
+        <a href="#" class="fab fa-instagram"></a>
+    </div>
+    <div class="credit">Criado por <span>Pocket Script Developers</span> | Todos os direitos reservados</div>
+
+</section>
+<div class="button-arrow">
+    <button class="arrow" onclick="back_toStart()">Volta aqui!</button>
+  </div>
+<script src="script.js"></script>
+<script>
+    function back_toStart() {
+        location.replace("/")
+    }
+    </script>
+    
+</body>
+</html>
