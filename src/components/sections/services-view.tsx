@@ -14,7 +14,7 @@ export function ServicesView() {
   return (
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
       <header className="max-w-3xl">
-        <h1 className="font-display text-3xl font-extrabold tracking-tight text-ink sm:text-5xl">
+        <h1 className="font-display text-3xl font-bold tracking-tight text-ink sm:text-5xl">
           {t('services.page.title')}
         </h1>
       </header>

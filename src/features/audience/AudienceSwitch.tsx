@@ -44,7 +44,8 @@ export function AudienceSwitch({
       role="group"
       aria-label={t('audience.label')}
       className={cn(
-        'inline-flex flex-wrap items-center gap-1 rounded-full border border-line bg-surface p-1',
+        'inline-flex items-center gap-1 rounded-full border border-line bg-surface p-1',
+        compact ? 'whitespace-nowrap' : 'flex-wrap',
         className,
       )}
     >

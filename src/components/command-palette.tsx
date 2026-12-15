@@ -30,6 +30,7 @@ import { projects } from '@/data/projects';
 import { useAudience } from '@/features/audience/audienceContext';
 import { useTheme } from '@/features/theme/themeContext';
 import { useLanguage } from '@/i18n/languageContext';
+import { useResumeUrl } from '@/i18n/useResumeUrl';
 
 interface CommandPaletteProps {
   open: boolean;
@@ -47,6 +48,7 @@ const pageRoutes = [
 export function CommandPalette({ open, onOpenChange }: CommandPaletteProps) {
   const router = useRouter();
   const { language, setLanguage, t } = useLanguage();
+  const resumeUrl = useResumeUrl();
   const { dark, toggleTheme } = useTheme();
   const { toggleAudience } = useAudience();
   const { openAssistant } = useAssistant();
@@ -190,7 +192,7 @@ export function CommandPalette({ open, onOpenChange }: CommandPaletteProps) {
             onSelect={() =>
               runAndClose(() => {
                 const link = document.createElement('a');
-                link.href = profile.resumeUrl;
+                link.href = resumeUrl;
                 link.download = '';
                 link.click();
               })

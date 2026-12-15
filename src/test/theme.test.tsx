@@ -90,12 +90,11 @@ describe('ThemeProvider & ThemeToggle', () => {
     expect(document.documentElement.classList.contains('dark')).toBe(true);
   });
 
-  it('define tokens de paleta roxa e --font-logo no @theme de src/app/globals.css', () => {
+  it('define tokens de paleta roxa e a fonte de título no @theme de src/app/globals.css', () => {
     const css = fs.readFileSync(path.resolve(process.cwd(), 'src/app/globals.css'), 'utf8');
     for (const step of [50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950]) {
       expect(css).toContain(`--color-brand-${step}:`);
     }
-    expect(css).toContain('--font-logo:');
     expect(css).toContain('--font-space-grotesk');
     expect(css).not.toContain('Bricolage');
     expect(css).toContain('--accent: var(--color-brand-700)');

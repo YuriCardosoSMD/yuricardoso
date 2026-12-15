@@ -1,6 +1,6 @@
 
 import type { Metadata, Viewport } from 'next';
-import { IBM_Plex_Mono, IBM_Plex_Sans, Russo_One, Space_Grotesk } from 'next/font/google';
+import { IBM_Plex_Mono, IBM_Plex_Sans, Space_Grotesk } from 'next/font/google';
 import type { ReactNode } from 'react';
 import { AppShell } from '@/components/layout/app-shell';
 import { Providers } from '@/components/providers';
@@ -9,14 +9,12 @@ import './globals.css';
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
   variable: '--font-space-grotesk',
   display: 'swap',
 });
 
 const ibmPlexSans = IBM_Plex_Sans({
   subsets: ['latin'],
-  weight: ['400', '500', '600'],
   variable: '--font-ibm-plex-sans',
   display: 'swap',
 });
@@ -26,13 +24,8 @@ const ibmPlexMono = IBM_Plex_Mono({
   weight: ['400', '500'],
   variable: '--font-ibm-plex-mono',
   display: 'swap',
-});
-
-const russoOne = Russo_One({
-  subsets: ['latin'],
-  weight: ['400'],
-  variable: '--font-russo-one',
-  display: 'swap',
+  // Só aparece em rótulos pequenos: não vale o pré-carregamento.
+  preload: false,
 });
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://yuricardososmd.github.io';
@@ -123,7 +116,6 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
         spaceGrotesk.variable,
         ibmPlexSans.variable,
         ibmPlexMono.variable,
-        russoOne.variable,
       )}
     >
       <head>

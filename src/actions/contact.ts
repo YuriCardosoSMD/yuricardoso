@@ -80,6 +80,17 @@ export async function submitContactAction(
   const resendApiKey = process.env.RESEND_API_KEY?.trim();
 
   if (!resendApiKey) {
+    // Em produção, fingir sucesso faria a mensagem se perder sem ninguém saber.
+    if (process.env.NODE_ENV === 'production') {
+      console.error('[contact] RESEND_API_KEY ausente em produção: mensagem não enviada.');
+      return {
+        status: 'error',
+        code: 'send_failed',
+        message: 'Não foi possível enviar sua mensagem agora. Tente novamente ou use o e-mail direto.',
+        values,
+      };
+    }
+
     console.info('[contact] Simulated send (RESEND_API_KEY missing):', {
       name,
       email,

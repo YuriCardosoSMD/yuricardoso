@@ -13,17 +13,19 @@ import { events } from '@/data/events';
 import { experiences } from '@/data/experiences';
 import { profile } from '@/data/profile';
 import { useLanguage } from '@/i18n/languageContext';
+import { useResumeUrl } from '@/i18n/useResumeUrl';
 import { cn } from '@/lib/utils';
 
 export function AboutView() {
   const { t } = useLanguage();
+  const resumeUrl = useResumeUrl();
 
   return (
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
       {/* Editorial Bio + Photo */}
       <section className="grid items-start gap-8 lg:grid-cols-12">
         <div className="lg:col-span-8">
-          <h1 className="font-display text-3xl font-extrabold tracking-tight text-ink sm:text-5xl">
+          <h1 className="font-display text-3xl font-bold tracking-tight text-ink sm:text-5xl">
             {t('about.page.title')}
           </h1>
           <div className="mt-8 rounded-2xl border border-line bg-surface p-6 sm:p-8">
@@ -35,7 +37,7 @@ export function AboutView() {
             </div>
             <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-line pt-6">
               <Button asChild>
-                <a href={profile.resumeUrl} download>
+                <a href={resumeUrl} download>
                   <FileDown size={16} aria-hidden="true" />
                   <span>{t('resume.download')}</span>
                 </a>

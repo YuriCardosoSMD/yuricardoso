@@ -65,9 +65,17 @@ const statusOptions: {
 ];
 
 export function ProjectsCatalog() {
+  return <CatalogView searchParams={useSearchParams()} />;
+}
+
+/** Catálogo sem filtros: é o que vai no HTML estático, antes de a URL ser lida no navegador. */
+export function ProjectsCatalogFallback() {
+  return <CatalogView searchParams={new URLSearchParams()} />;
+}
+
+function CatalogView({ searchParams }: { searchParams: Pick<URLSearchParams, 'get'> }) {
   const { t } = useLanguage();
   const router = useRouter();
-  const searchParams = useSearchParams();
   const [showAllLab, setShowAllLab] = useState(false);
 
   const rawCategory = searchParams.get('cat');
@@ -144,7 +152,7 @@ export function ProjectsCatalog() {
   return (
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
       <header className="max-w-3xl">
-        <h1 className="font-display text-3xl font-extrabold tracking-tight text-ink sm:text-5xl">
+        <h1 className="font-display text-3xl font-bold tracking-tight text-ink sm:text-5xl">
           {t('projects.page.title')}
         </h1>
       </header>
@@ -343,7 +351,7 @@ export function ProjectsCatalog() {
                           : 'text-muted hover:text-ink',
                       )}
                     >
-                      {t('projects.lab.featured')}
+                      {t('projects.lab.featured')} ({allLabProjects.filter((p) => p.labFeatured).length})
                     </button>
                     <button
                       type="button"

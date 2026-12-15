@@ -7,17 +7,19 @@ import { Logo } from '@/components/Logo';
 import { SocialLinks } from '@/components/SocialLinks';
 import { profile } from '@/data/profile';
 import { useLanguage } from '@/i18n/languageContext';
+import { useResumeUrl } from '@/i18n/useResumeUrl';
 import { cn } from '@/lib/utils';
 
 export function Footer() {
   const pathname = usePathname();
   const { t } = useLanguage();
+  const resumeUrl = useResumeUrl();
   const year = new Date().getFullYear();
   const hideTopBorder = pathname === '/';
 
   return (
     <footer className={cn('bg-surface', !hideTopBorder && 'border-t border-line')}>
-      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+      <div className="mx-auto max-w-6xl px-4 pb-24 pt-12 sm:px-6 sm:pb-12">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-center">
           <div className="space-y-2">
             <Logo size="sm" showName />
@@ -28,7 +30,7 @@ export function Footer() {
           <div className="flex flex-col items-start gap-4 md:items-end">
             <SocialLinks />
             <a
-              href={profile.resumeUrl}
+              href={resumeUrl}
               download
               className="inline-flex min-h-[44px] items-center gap-2 text-sm font-medium text-accent hover:underline"
             >

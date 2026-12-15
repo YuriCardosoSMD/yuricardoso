@@ -40,7 +40,7 @@ export function LivingSchematic() {
 
       {/* Discreet 2x2 connected schematic — active state only, no continuous loop */}
       <div className="relative mt-3.5 rounded-xl border border-line bg-canvas/70 p-3">
-        <svg viewBox="0 0 400 32" aria-hidden="true" className="mb-2.5 hidden h-5 w-full sm:block">
+        <svg viewBox="0 0 400 32" aria-hidden="true" className="mb-2.5 hidden h-5 w-full sm:block lg:hidden">
           <path
             d="M 48 16 L 152 16 L 248 16 L 352 16"
             fill="none"
@@ -64,7 +64,8 @@ export function LivingSchematic() {
           })}
         </svg>
 
-        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+        {/* No desktop o card fica na lateral estreita: uma coluna evita rótulos cortados. */}
+        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-1">
           {nodes.map(({ id, code, icon: Icon }) => {
             const active = selected === id;
             return (
@@ -93,7 +94,7 @@ export function LivingSchematic() {
                   </span>
                   <span className="min-w-0">
                     <span className="block font-mono text-[10px] text-muted">{code}</span>
-                    <span className="block truncate text-xs font-semibold text-ink">
+                    <span className="block text-xs font-semibold text-ink">
                       {labelFor(id)}
                     </span>
                   </span>

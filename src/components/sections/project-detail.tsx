@@ -38,7 +38,7 @@ export function ProjectDetailView({ project }: ProjectDetailViewProps) {
           <span className="text-xs text-muted">{project.year}</span>
         </div>
 
-        <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
+        <h1 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
           {t(project.titleKey)}
         </h1>
 

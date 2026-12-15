@@ -5,7 +5,7 @@
 ![React 19](https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-Gemini_2.5_Flash-4285F4?style=flat-square&logo=google&logoColor=white)
+![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-Gemini_3.5_Flash--Lite-4285F4?style=flat-square&logo=google&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-17%20tests-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 
 Portfólio pessoal e vitrine técnica de **Yuri Cardoso**, migrado de uma SPA em Vite para uma aplicação **Full Stack & AI** em produção com **Next.js 16 (App Router)**, **React 19**, **TypeScript (`strict: true`)**, **Tailwind CSS v4**, **shadcn/ui**, **Zod + Server Actions + Resend** e **Vercel AI SDK**.
@@ -25,9 +25,9 @@ Portfólio pessoal e vitrine técnica de **Yuri Cardoso**, migrado de uma SPA em
 - **Catálogo de Projetos + 10 Demos Legadas:** 18 projetos catalogados com filtros via URL (`searchParams`), páginas individuais de estudo de caso (`/projetos/[slug]`) e 10 mini-projetos estáticos preservados intactos em `public/demos/`.
 
 ### Camada Full Stack & IA Aplicada
-- **Assistente de IA em Streaming (`/api/chat`):** integrado ao portfólio via `Sheet` (`shadcn/ui`) usando **Vercel AI SDK** (`@ai-sdk/google` com `gemini-2.5-flash` e `@ai-sdk/react`), respondendo perguntas de recrutadores estritamente ancoradas nos dados reais do portfólio (`src/data/ai-context.ts`).
+- **Assistente de IA em Streaming (`/api/chat`):** integrado ao portfólio via `Sheet` (`shadcn/ui`) usando **Vercel AI SDK** (`@ai-sdk/google` com `gemini-3.5-flash-lite` e `@ai-sdk/react`), respondendo perguntas de recrutadores estritamente ancoradas nos dados reais do portfólio (`src/data/ai-context.ts`).
 - **Formulário de Contato Ponta a Ponta:** implementado com **Next.js Server Actions**, **`useActionState` (React 19)**, validação tipada com **Zod**, envio real via **Resend**, proteção silenciosa contra bots (**honeypot**) e **rate limiting por IP**.
-- **SEO & Performance Nativos:** tipografia otimizada via `next/font/google` (`Space Grotesk`, `IBM Plex Sans`, `IBM Plex Mono`, `Russo One`), imagens com `next/image`, JSON-LD (`Person`) e Metadata API dinâmica (`robots.ts`, `sitemap.ts`, `manifest.ts`).
+- **SEO & Performance Nativos:** tipografia otimizada via `next/font/google` (`Space Grotesk`, `IBM Plex Sans`, `IBM Plex Mono`), imagens com `next/image`, JSON-LD (`Person`) e Metadata API dinâmica (`robots.ts`, `sitemap.ts`, `manifest.ts`).
 
 ---
 
@@ -39,7 +39,7 @@ Portfólio pessoal e vitrine técnica de **Yuri Cardoso**, migrado de uma SPA em
 | **Estilização** | Tailwind CSS v4 (CSS-first com `@import "tailwindcss"` e `@theme`, sem `tailwind.config.*`) |
 | **UI & Animações** | shadcn/ui (Radix UI + `cmdk`), `lucide-react`, `motion` |
 | **Backend & Validação** | Next.js Server Actions, Zod, Resend, Rate Limiter em memória, Honeypot |
-| **IA Aplicada** | Vercel AI SDK (`ai`, `@ai-sdk/google`, `@ai-sdk/react`) + Gemini 2.5 Flash |
+| **IA Aplicada** | Vercel AI SDK (`ai`, `@ai-sdk/google`, `@ai-sdk/react`) + Gemini 3.5 Flash-Lite |
 | **Qualidade & Testes** | Vitest, Testing Library, ESLint (`eslint-config-next`), TypeScript `noEmit` |
 
 ---
@@ -102,13 +102,13 @@ Crie um arquivo `.env.local` a partir do `.env.example` na raiz do projeto:
 
 | Variável | Obrigatória | Descrição |
 | :--- | :--- | :--- |
-| `GOOGLE_GENERATIVE_AI_API_KEY` | Para o Assistente de IA | Chave da API Gemini (Google AI Studio) usada em `/api/chat` (`gemini-2.5-flash`). |
+| `GOOGLE_GENERATIVE_AI_API_KEY` | Para o Assistente de IA | Chave da API Gemini (Google AI Studio) usada em `/api/chat` (`gemini-3.5-flash-lite`). |
 | `RESEND_API_KEY` | Para envio real de e-mail | Chave da API Resend usada em `src/actions/contact.ts`. |
 | `RESEND_FROM_EMAIL` | Opcional | Remetente verificado no Resend (padrão: `Portfolio <onboarding@resend.dev>`). |
 | `CONTACT_TO_EMAIL` | Opcional | E-mail de destino das mensagens (padrão: `yu.cardoso10@gmail.com`). |
 | `NEXT_PUBLIC_SITE_URL` | Recomendada em produção | URL pública usada em `metadataBase`, `sitemap.xml` e `robots.txt`. |
 
-> **Modo local sem chaves:** se `RESEND_API_KEY` estiver ausente, o formulário de contato valida os campos normalmente e retorna sucesso simulado com log estruturado no terminal. Se `GOOGLE_GENERATIVE_AI_API_KEY` estiver ausente, `/api/chat` retorna HTTP `503` com aviso amigável na interface sem quebrar a aplicação.
+> **Modo local sem chaves:** em desenvolvimento, se `RESEND_API_KEY` estiver ausente, o formulário de contato valida os campos normalmente e retorna sucesso simulado com log no terminal. Em produção, a falta da chave retorna erro e orienta a usar o e-mail direto. Se `GOOGLE_GENERATIVE_AI_API_KEY` estiver ausente, `/api/chat` retorna HTTP `503` com aviso amigável na interface sem quebrar a aplicação.
 
 ---
 

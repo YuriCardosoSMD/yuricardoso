@@ -18,14 +18,17 @@ import { experiences } from '@/data/experiences';
 import { profile } from '@/data/profile';
 import { featuredProjects } from '@/data/projects';
 import { processSteps, serviceOffers } from '@/data/services';
+import { AudienceSwitch } from '@/features/audience/AudienceSwitch';
 import { useAudience } from '@/features/audience/audienceContext';
 import { ProjectCard } from '@/features/projects/ProjectCard';
 import { useLanguage } from '@/i18n/languageContext';
+import { useResumeUrl } from '@/i18n/useResumeUrl';
 import { cn } from '@/lib/utils';
 
 export function HomeSections() {
   const { audience } = useAudience();
   const { t } = useLanguage();
+  const resumeUrl = useResumeUrl();
 
   const leadProject = featuredProjects[0];
   const secondaryProjects = featuredProjects.slice(1, 3);
@@ -277,7 +280,7 @@ export function HomeSections() {
             <ArrowRight size={15} aria-hidden="true" />
           </Link>
           <a
-            href={profile.resumeUrl}
+            href={resumeUrl}
             download
             className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-brand-300/40 bg-transparent px-5 py-2.5 text-sm font-medium text-white transition-colors duration-150 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
           >
@@ -296,12 +299,10 @@ export function HomeSections() {
         <div aria-hidden="true" className="hero-grid pointer-events-none absolute inset-0" />
         <div className="relative mx-auto max-w-6xl px-4 pb-16 pt-14 sm:px-6 sm:pt-20">
           <div className="grid items-center gap-10 lg:grid-cols-12">
-            <m.div
-              initial={{ opacity: 0, y: 12 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-              className="lg:col-span-8"
-            >
+            <div className="rise-in lg:col-span-8">
+              {/* Abaixo de lg o header não mostra o seletor, então ele aparece aqui. */}
+              <AudienceSwitch compact className="mb-5 lg:hidden" />
+
               <p className="text-base font-semibold text-muted sm:text-lg">{profile.name}</p>
 
               <AnimatePresence mode="wait" initial={false}>
@@ -331,7 +332,7 @@ export function HomeSections() {
                       </Link>
                     </Button>
                     <Button asChild variant="outline">
-                      <a href={profile.resumeUrl} download>
+                      <a href={resumeUrl} download>
                         <FileDown size={15} aria-hidden="true" />
                         <span>{t('hero.cta.secondary.companies')}</span>
                       </a>
@@ -355,16 +356,11 @@ export function HomeSections() {
               </div>
 
               <SocialLinks className="mt-8" />
-            </m.div>
+            </div>
 
-            <m.div
-              initial={{ opacity: 0, y: 12 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.4, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
-              className="lg:col-span-4"
-            >
+            <div className="rise-in rise-in-delayed lg:col-span-4">
               {showHeroPhoto ? <HeroPhoto priority /> : <LivingSchematic />}
-            </m.div>
+            </div>
           </div>
         </div>
       </section>
@@ -372,13 +368,7 @@ export function HomeSections() {
       <div>
         {audience === 'companies' ? (
           <>
-            <m.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.3, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-            >
-              {FeaturedProjectsBlock}
-            </m.div>
+            <div className="rise-in rise-in-delayed">{FeaturedProjectsBlock}</div>
             {StackBlock}
             {TrajectoryBlock}
             <TestimonialsSection />
@@ -386,13 +376,7 @@ export function HomeSections() {
           </>
         ) : (
           <>
-            <m.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.3, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-            >
-              {ServicesBlock}
-            </m.div>
+            <div className="rise-in rise-in-delayed">{ServicesBlock}</div>
             {FeaturedProjectsBlock}
             <TestimonialsSection />
             {ContactCtaBlock}

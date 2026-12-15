@@ -1,5 +1,6 @@
 'use client';
 
+import { stripUrlParams } from '@/lib/url-preference';
 import { useCallback, useEffect, useMemo, useSyncExternalStore, type ReactNode } from 'react';
 import {
   LanguageContext,
@@ -43,12 +44,20 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   const setLanguage = useCallback((nextLanguage: Language) => {
     try {
       localStorage.setItem('language', nextLanguage);
+      stripUrlParams(['lang']);
     } catch {
       // Ignore storage errors
     }
     document.documentElement.lang = nextLanguage;
     window.dispatchEvent(new Event(LANGUAGE_CHANGE_EVENT));
   }, []);
+
+  // Um link com ?lang vale como escolha do visitante: salva e limpa a URL.
+  useEffect(() => {
+    if (/[?&]lang=/i.test(window.location.search + window.location.hash)) {
+      setLanguage(getLanguageSnapshot());
+    }
+  }, [setLanguage]);
 
   const t = useMemo<Translator>(() => {
     const dictionary = translations[language];

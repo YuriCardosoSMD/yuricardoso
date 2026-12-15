@@ -10,8 +10,6 @@ export const ptBR = {
   'nav.about': 'Sobre',
   'nav.contact': 'Contato',
   'nav.openMenu': 'Abrir menu',
-  'nav.closeMenu': 'Fechar menu',
-  'nav.quickActions': 'Atalhos e configurações',
   'theme.toLight': 'Ativar modo claro',
   'theme.toDark': 'Ativar modo escuro',
   'theme.lightLabel': 'Claro',
@@ -33,7 +31,6 @@ export const ptBR = {
   'command.action.toggleAudience': 'Alternar modo de visualização',
   'command.action.copyEmail': 'Copiar e-mail (yu.cardoso10@gmail.com)',
   'command.action.downloadCv': 'Baixar currículo (PDF)',
-  'command.close': 'Fechar paleta de comandos',
 
   // Seletor de público
   'audience.label': 'Modo de visualização',
@@ -43,10 +40,6 @@ export const ptBR = {
   'audience.freelance.short': 'Freelance',
 
   // Meta e utilitários
-  'meta.portfolio': 'Portfólio',
-  'meta.homeDescription':
-    'Yuri Cardoso — Desenvolvedor full-stack focado em aplicações web, expandindo para IA, automação e dados. Projetos, serviços e currículo.',
-  'loading.page': 'Carregando página...',
   'error.title': 'Algo deu errado',
   'error.description': 'Ocorreu um erro inesperado ao exibir esta página.',
   'error.reload': 'Recarregar página',
@@ -57,14 +50,12 @@ export const ptBR = {
   'social.copyEmail': 'Copiar e-mail',
 
   // Hero & Esquema Vivo
-  'hero.eyebrow.companies': 'Fortaleza, CE · Presencial, híbrido ou remoto',
-  'hero.eyebrow.freelance': 'Sob medida · Web, IA & Dados',
   'hero.headline.companies':
-    'Desenvolvo aplicações web de ponta a ponta, e estou levando essa base para IA e dados.',
+    'Desenvolvedor full-stack: Node.js, TypeScript e React.',
   'hero.headline.freelance':
     'Sites, sistemas web e automações pensados para resolver um problema real do seu negócio.',
   'hero.sub.companies':
-    'Estudante de Sistemas e Mídias Digitais (UFC) e técnico em Informática (IFCE), atuando hoje com curadoria de chatbots na Lanlink enquanto construo sistemas com React, TypeScript, Node.js, Python e SQL.',
+    'Hoje desenvolvo back-end em Node.js no IPREDE, num projeto de extensão da UFC, e faço curadoria de chatbot na Lanlink.',
   'hero.sub.freelance':
     'Da interface clara ao banco de dados estruturado, entrego aplicações rápidas, painéis de métricas e fluxos automatizados com foco em clareza técnica e manutenção simples.',
   'hero.cta.primary.companies': 'Ver projetos',
@@ -174,7 +165,7 @@ export const ptBR = {
   'projects.section.lab': 'Laboratório e demos interativos',
   'projects.section.labSubtitle':
     'Seleção com os principais experimentos interativos no navegador.',
-  'projects.lab.featured': 'Principais (5)',
+  'projects.lab.featured': 'Principais',
   'projects.lab.all': 'Todos',
   'projects.status.published': 'Publicado',
   'projects.status.comingSoon': 'Em breve',
@@ -184,7 +175,6 @@ export const ptBR = {
   'projects.action.details': 'Detalhes',
   'projects.action.demo': 'Testar no navegador',
   'projects.action.code': 'Ver código',
-  'projects.drawer.close': 'Fechar detalhes do projeto',
   'projects.drawer.problem': 'Problema e contexto',
   'projects.drawer.proposal': 'Proposta planejada',
   'projects.drawer.role': 'Meu papel',
@@ -526,17 +516,17 @@ export const ptBR = {
   'services.faq.q4.a':
     'Envie um resumo breve pela página de Contato ou por e-mail. Respondo em até 1 dia útil com perguntas objetivas ou sugestão de conversa rápida.',
   'services.cta.title': 'Quer tirar um projeto do papel?',
-  'services.cta.button': 'Solicitar proposta por e-mail',
+  'services.cta.button': 'Pedir orçamento',
 
   // Sobre & Trajetória
   'about.page.title': 'Sobre & trajetória',
   'about.bio.title': 'Quem está por trás do código',
   'about.bio.p1':
-    'Sou Yuri Cardoso, estudante de Sistemas e Mídias Digitais na Universidade Federal do Ceará (UFC) e técnico em Informática formado pelo Instituto Federal do Ceará (IFCE).',
+    'Sou Yuri Cardoso, desenvolvedor full-stack em início de carreira. No IPREDE, num projeto de extensão da UFC, desenvolvo funcionalidades back-end em Node.js com Firebase, valido rotas no Postman, trabalho com Pull Requests e documento os requisitos e o back-end.',
   'about.bio.p2':
-    'Hoje trabalho na Lanlink como Assistente de Curadoria de Chatbot: analiso conversas reais, ajusto fluxos conversacionais e acompanho métricas de atendimento. Essa rotina me deu uma visão prática de onde sistemas web, dados e inteligência artificial se encontram.',
+    'Também sou Assistente de Curadoria de Chatbot na Lanlink: analiso conversas reais, ajusto fluxos e acompanho métricas de atendimento. Isso me dá uma visão prática de onde web, dados e IA se encontram.',
   'about.bio.p3':
-    'No desenvolvimento, construo aplicações com TypeScript, React, Node.js, Python e SQL, buscando sempre código legível, interfaces acessíveis e arquitetura proporcional ao problema.',
+    'Curso Sistemas e Mídias Digitais na UFC e sou técnico em Informática pelo IFCE. Nos meus projetos uso TypeScript, React, Node.js, Python e SQL.',
   'about.photoAlt': 'Foto de perfil de Yuri Cardoso',
   'about.facts.locationLabel': 'Base & modelo',
   'about.facts.locationValue': 'Fortaleza, CE · Presencial, híbrido ou remoto',
@@ -599,28 +589,16 @@ export const ptBR = {
   'contact.direct.response': 'Costumo responder em até 1 dia útil.',
   'testimonials.title': 'Depoimentos',
   'testimonials.subtitle': 'Relatos de quem já trabalhou ou construiu projetos comigo.',
-  'contact.form.title': 'Montar mensagem por e-mail',
+  'contact.form.title': 'Enviar mensagem',
   'contact.form.name': 'Seu nome',
   'contact.form.namePlaceholder': 'Ex.: Ana Silva',
   'contact.form.company': 'Empresa ou contexto (opcional)',
   'contact.form.companyPlaceholder': 'Ex.: Empresa X ou Projeto pessoal',
-  'contact.form.topic': 'Assunto',
-  'contact.form.topic.web': 'Site ou aplicação web sob medida',
-  'contact.form.topic.ai': 'Automação ou assistente com IA',
-  'contact.form.topic.data': 'Dashboard ou organização de dados',
-  'contact.form.topic.hiring': 'Vaga / Oportunidade profissional',
-  'contact.form.topic.other': 'Outro assunto',
   'contact.form.timeline': 'Prazo estimado (opcional)',
   'contact.form.timelinePlaceholder': 'Ex.: Próximo mês, flexível',
   'contact.form.message': 'Mensagem',
   'contact.form.messagePlaceholder':
     'Conte brevemente o objetivo, contexto ou detalhes da vaga/projeto...',
-  'contact.form.submit': 'Abrir no aplicativo de e-mail',
-  'contact.form.copyMessage': 'Copiar texto da mensagem',
-  'contact.form.copiedMessage': 'Mensagem copiada',
-  'contact.form.errorRequired': 'Preencha seu nome e uma mensagem curta antes de continuar.',
-  'contact.form.readyHint':
-    'Seu aplicativo de e-mail foi acionado. Se preferir, copie o texto pronto ou o endereço ao lado.',
 
   // Rodapé
   'footer.tagline': 'Desenvolvido com React, TypeScript e atenção ao detalhe.',

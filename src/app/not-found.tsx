@@ -8,7 +8,7 @@ export default function NotFound() {
       <p className="font-mono text-xs font-semibold uppercase tracking-widest text-accent">
         404
       </p>
-      <h1 className="mt-2 font-display text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
+      <h1 className="mt-2 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
         Página não encontrada
       </h1>
       <p className="mt-3 text-base text-muted">

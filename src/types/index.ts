@@ -17,10 +17,7 @@ export type ProjectTier = 'case-study' | 'concept' | 'lab';
 
 export type ProjectPreviewKind =
   | 'image'
-  | 'portfolio-ui'
   | 'currency-ui'
-  | 'weather-ui'
-  | 'dashboard-ui'
   | 'blueprint-copilot'
   | 'blueprint-helpdesk'
   | 'blueprint-pulso'

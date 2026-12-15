@@ -1,7 +1,7 @@
 'use client';
 
 import { AlertCircle, CheckCircle2, Loader2, Send } from 'lucide-react';
-import { useActionState, useState } from 'react';
+import { useActionState, useEffect, useRef, useState } from 'react';
 import { submitContactAction } from '@/actions/contact';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -35,6 +35,14 @@ export function ContactForm() {
   const [formKey, setFormKey] = useState(0);
 
   const isEn = language === 'en-US';
+  const formRef = useRef<HTMLFormElement>(null);
+
+  // Após um envio inválido, o foco vai para o primeiro campo com erro.
+  useEffect(() => {
+    if (state.fieldErrors) {
+      formRef.current?.querySelector<HTMLElement>('[aria-invalid="true"]')?.focus();
+    }
+  }, [state]);
 
   const getFieldError = (field: ContactFieldName) => state.fieldErrors?.[field];
 
@@ -78,6 +86,7 @@ export function ContactForm() {
 
   return (
     <form
+      ref={formRef}
       key={state.status === 'success' ? `reset-${formKey}` : 'active'}
       action={formAction}
       onSubmit={() => {
@@ -107,6 +116,7 @@ export function ContactForm() {
           <Input
             id="contact-name"
             name="name"
+            autoComplete="name"
             type="text"
             required
             defaultValue={defaultValues?.name ?? ''}
@@ -122,6 +132,7 @@ export function ContactForm() {
           <Input
             id="contact-email"
             name="email"
+            autoComplete="email"
             type="email"
             required
             defaultValue={defaultValues?.email ?? ''}
@@ -158,6 +169,7 @@ export function ContactForm() {
           <Input
             id="contact-company"
             name="company"
+            autoComplete="organization"
             type="text"
             defaultValue={defaultValues?.company ?? ''}
             placeholder={t('contact.form.companyPlaceholder')}

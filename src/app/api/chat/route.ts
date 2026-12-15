@@ -100,18 +100,20 @@ export async function POST(req: Request): Promise<Response> {
     }))
     .filter((msg) => msg.parts.length > 0) as Array<Omit<UIMessage, 'id'>>;
 
-  if (sanitizedMessages.length === 0) {
+  // O Gemini 3.x responde 400 quando a conversa termina em um turno do modelo.
+  if (sanitizedMessages.at(-1)?.role !== 'user') {
     return NextResponse.json({ error: 'Nenhuma mensagem de texto válida.' }, { status: 400 });
   }
 
   const modelMessages = await convertToModelMessages(sanitizedMessages);
 
   const result = streamText({
-    model: google('gemini-2.5-flash'),
+    model: google('gemini-3.5-flash-lite'),
     system: PORTFOLIO_SYSTEM_PROMPT,
     messages: modelMessages,
     maxOutputTokens: 600,
-    temperature: 0.3,
+    // Tokens de raciocínio contam no limite acima, por isso o nível mínimo é explícito.
+    providerOptions: { google: { thinkingConfig: { thinkingLevel: 'minimal' } } },
   });
 
   return result.toUIMessageStreamResponse();

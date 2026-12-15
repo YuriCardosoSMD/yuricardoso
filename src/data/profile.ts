@@ -13,8 +13,14 @@ export const profile = {
   heroVisual: 'schematic' as HeroVisualMode,
   photoUrl: '/assets/foto.jpeg',
   resumeUrl: '/curriculo-yuri-cardoso.pdf',
+  // Para publicar a versão em inglês: coloque o PDF em public/ e troque null por '/resume-yuri-cardoso.pdf'.
+  resumeUrlEn: null as string | null,
   demosRepoBase: 'https://github.com/YuriCardosoSMD/YuriCardosoSMD.github.io/tree/main/public/demos',
 } as const;
+
+export function getResumeUrl(language: 'pt-BR' | 'en-US'): string {
+  return (language === 'en-US' && profile.resumeUrlEn) || profile.resumeUrl;
+}
 
 export const socialLinks: SocialLink[] = [
   {

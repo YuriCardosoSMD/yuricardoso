@@ -12,8 +12,6 @@ export const enUS = {
   'nav.about': 'About',
   'nav.contact': 'Contact',
   'nav.openMenu': 'Open menu',
-  'nav.closeMenu': 'Close menu',
-  'nav.quickActions': 'Quick actions and settings',
   'theme.toLight': 'Switch to light mode',
   'theme.toDark': 'Switch to dark mode',
   'theme.lightLabel': 'Light',
@@ -35,7 +33,6 @@ export const enUS = {
   'command.action.toggleAudience': 'Switch view mode',
   'command.action.copyEmail': 'Copy email (yu.cardoso10@gmail.com)',
   'command.action.downloadCv': 'Download resume (PDF)',
-  'command.close': 'Close command palette',
 
   // Audience switcher
   'audience.label': 'Audience view',
@@ -45,10 +42,6 @@ export const enUS = {
   'audience.freelance.short': 'Freelance',
 
   // Meta & utilities
-  'meta.portfolio': 'Portfolio',
-  'meta.homeDescription':
-    'Yuri Cardoso — Full-stack developer focused on web applications, expanding into AI, automation, and data. Projects, services, and resume.',
-  'loading.page': 'Loading page...',
   'error.title': 'Something went wrong',
   'error.description': 'An unexpected error occurred while rendering this page.',
   'error.reload': 'Reload page',
@@ -59,14 +52,12 @@ export const enUS = {
   'social.copyEmail': 'Copy email',
 
   // Hero & Living Schematic
-  'hero.eyebrow.companies': 'Fortaleza, Brazil · On-site, hybrid, or remote',
-  'hero.eyebrow.freelance': 'Tailored builds · Web, AI & Data',
   'hero.headline.companies':
-    'I build end-to-end web applications, and I am expanding that foundation into AI and data.',
+    'Full-stack developer: Node.js, TypeScript, and React.',
   'hero.headline.freelance':
     'Websites, web systems, and automations built to solve a real problem in your business.',
   'hero.sub.companies':
-    'Digital Systems & Media undergrad (UFC) and IT technician (IFCE), currently working in chatbot curation at Lanlink while shipping systems with React, TypeScript, Node.js, Python, and SQL.',
+    'I currently build Node.js back-end features at IPREDE, in a UFC outreach project, and work in chatbot curation at Lanlink.',
   'hero.sub.freelance':
     'From clean interfaces to structured databases, I deliver fast applications, metrics dashboards, and automated workflows built to stay maintainable.',
   'hero.cta.primary.companies': 'View projects',
@@ -176,7 +167,7 @@ export const enUS = {
   'projects.section.lab': 'Lab & interactive browser demos',
   'projects.section.labSubtitle':
     'Curated selection of interactive browser experiments.',
-  'projects.lab.featured': 'Top picks (5)',
+  'projects.lab.featured': 'Top picks',
   'projects.lab.all': 'All',
   'projects.status.published': 'Published',
   'projects.status.comingSoon': 'Coming soon',
@@ -186,7 +177,6 @@ export const enUS = {
   'projects.action.details': 'Details',
   'projects.action.demo': 'Live demo',
   'projects.action.code': 'View code',
-  'projects.drawer.close': 'Close project details',
   'projects.drawer.problem': 'Problem & context',
   'projects.drawer.proposal': 'Planned proposal',
   'projects.drawer.role': 'My role',
@@ -528,17 +518,17 @@ export const enUS = {
   'services.faq.q4.a':
     'Send a short summary via the Contact page or email. I reply within 1 business day with focused questions or a quick call slot.',
   'services.cta.title': 'Ready to bring a project to life?',
-  'services.cta.button': 'Request a proposal by email',
+  'services.cta.button': 'Request a quote',
 
   // About & Background
   'about.page.title': 'About & background',
   'about.bio.title': 'Behind the code',
   'about.bio.p1':
-    'I am Yuri Cardoso, a Digital Systems and Media student at the Federal University of Ceará (UFC) and an IT Technician graduated from the Federal Institute of Ceará (IFCE).',
+    'I am Yuri Cardoso, an early-career full-stack developer. At IPREDE, in a UFC outreach project, I build Node.js back-end features with Firebase, validate routes in Postman, work through pull requests, and document the requirements and the back end.',
   'about.bio.p2':
-    'I currently work at Lanlink as a Chatbot Curation Assistant: reviewing real transcripts, tuning conversational flows, and tracking service metrics. That daily work gave me a practical view of where web software, data, and AI meet.',
+    'I also work at Lanlink as a Chatbot Curation Assistant: I review real conversations, tune flows, and track service metrics. It gives me a practical view of where web, data, and AI meet.',
   'about.bio.p3':
-    'In engineering, I build applications with TypeScript, React, Node.js, Python, and SQL — aiming for readable code, accessible UIs, and architecture proportional to the problem.',
+    'I study Digital Systems and Media at UFC and hold an IT Technician degree from IFCE. My projects use TypeScript, React, Node.js, Python, and SQL.',
   'about.photoAlt': 'Profile photo of Yuri Cardoso',
   'about.facts.locationLabel': 'Base & work style',
   'about.facts.locationValue': 'Fortaleza, Brazil · On-site, hybrid, or remote',
@@ -601,28 +591,16 @@ export const enUS = {
   'contact.direct.response': 'Typical reply within 1 business day.',
   'testimonials.title': 'Testimonials',
   'testimonials.subtitle': 'Feedback from people I have worked or built projects with.',
-  'contact.form.title': 'Compose email message',
+  'contact.form.title': 'Send a message',
   'contact.form.name': 'Your name',
   'contact.form.namePlaceholder': 'e.g. Alex Morgan',
   'contact.form.company': 'Company or context (optional)',
   'contact.form.companyPlaceholder': 'e.g. Acme Corp or Personal project',
-  'contact.form.topic': 'Topic',
-  'contact.form.topic.web': 'Custom website or web app',
-  'contact.form.topic.ai': 'AI automation or assistant',
-  'contact.form.topic.data': 'Dashboard or data pipeline',
-  'contact.form.topic.hiring': 'Job opportunity / Hiring',
-  'contact.form.topic.other': 'Other topic',
   'contact.form.timeline': 'Target timeline (optional)',
   'contact.form.timelinePlaceholder': 'e.g. Next month, flexible',
   'contact.form.message': 'Message',
   'contact.form.messagePlaceholder':
     'Briefly share the goal, context, or details about the role/project...',
-  'contact.form.submit': 'Open in email app',
-  'contact.form.copyMessage': 'Copy message text',
-  'contact.form.copiedMessage': 'Message copied',
-  'contact.form.errorRequired': 'Please enter your name and a short message before continuing.',
-  'contact.form.readyHint':
-    'Your email client was triggered. If needed, copy the formatted text or address directly.',
 
   // Footer
   'footer.tagline': 'Built with React, TypeScript, and attention to detail.',

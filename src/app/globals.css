@@ -14,7 +14,6 @@
   --color-brand-800: #5b21b6;
   --color-brand-900: #4c1d95;
   --color-brand-950: #2e1065;
-  --font-logo: var(--font-russo-one), ui-sans-serif, system-ui, sans-serif;
 }
 
 :root {
@@ -24,6 +23,9 @@
   --fg-ink: #1a1530;
   --fg-muted: #5f5a72;
   --border-line: rgb(26 21 48 / 0.10);
+  --border-field: #878299;
+  --danger: #b91c1c;
+  --danger-ink: #ffffff;
   --border-strong: rgb(26 21 48 / 0.20);
   --accent: var(--color-brand-700);
   --accent-hover: var(--color-brand-800);
@@ -43,6 +45,9 @@
   --fg-ink: #ece9f5;
   --fg-muted: #9d97ae;
   --border-line: rgb(236 233 245 / 0.10);
+  --border-field: #6e6887;
+  --danger: #f87171;
+  --danger-ink: #2b0a0a;
   --border-strong: rgb(236 233 245 / 0.20);
   --accent: var(--color-brand-400);
   --accent-hover: var(--color-brand-300);
@@ -62,6 +67,7 @@
   --color-ink: var(--fg-ink);
   --color-muted: var(--fg-muted);
   --color-line: var(--border-line);
+  --color-field: var(--border-field);
   --color-line-strong: var(--border-strong);
   --color-accent: var(--accent);
   --color-accent-hover: var(--accent-hover);
@@ -81,8 +87,8 @@
   --color-secondary: var(--bg-surface);
   --color-secondary-foreground: var(--fg-ink);
   --color-muted-foreground: var(--fg-muted);
-  --color-destructive: #dc2626;
-  --color-destructive-foreground: #ffffff;
+  --color-destructive: var(--danger);
+  --color-destructive-foreground: var(--danger-ink);
   --color-border: var(--border-line);
   --color-input: var(--border-strong);
   --color-ring: var(--accent);
@@ -126,6 +132,23 @@
   .dark ::selection {
     background-color: var(--color-brand-800);
     color: var(--color-brand-50);
+  }
+}
+
+/* Entrada do hero: anima só a posição, para o conteúdo aparecer já na primeira pintura. */
+@keyframes rise-in {
+  from {
+    transform: translateY(12px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .rise-in {
+    animation: rise-in 0.35s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+
+  .rise-in-delayed {
+    animation-delay: 0.08s;
   }
 }
 

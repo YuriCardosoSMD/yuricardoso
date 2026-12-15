@@ -8,9 +8,11 @@ import { ContactForm } from '@/components/sections/contact-form';
 import { Button } from '@/components/ui/button';
 import { profile } from '@/data/profile';
 import { useLanguage } from '@/i18n/languageContext';
+import { useResumeUrl } from '@/i18n/useResumeUrl';
 
 export function ContactView() {
   const { t } = useLanguage();
+  const resumeUrl = useResumeUrl();
   const [copiedEmail, setCopiedEmail] = useState(false);
 
   const handleCopyEmail = () => {
@@ -22,7 +24,7 @@ export function ContactView() {
   return (
     <main id="main-content" tabIndex={-1} className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
       <header className="max-w-3xl">
-        <h1 className="font-display text-3xl font-extrabold tracking-tight text-ink sm:text-5xl">
+        <h1 className="font-display text-3xl font-bold tracking-tight text-ink sm:text-5xl">
           {t('contact.page.title')}
         </h1>
       </header>
@@ -108,7 +110,7 @@ export function ContactView() {
             <div className="mt-6 space-y-4 border-t border-line pt-5">
               <SocialLinks />
               <Button asChild variant="outline" className="w-full">
-                <a href={profile.resumeUrl} download>
+                <a href={resumeUrl} download>
                   <FileDown size={15} aria-hidden="true" />
                   <span>{t('resume.download')}</span>
                 </a>

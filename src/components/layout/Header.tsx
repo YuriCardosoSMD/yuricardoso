@@ -7,12 +7,12 @@ import { useState } from 'react';
 import { Logo } from '@/components/Logo';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from '@/components/ui/sheet';
-import { profile } from '@/data/profile';
 import { AudienceSwitch } from '@/features/audience/AudienceSwitch';
 import { useAudience } from '@/features/audience/audienceContext';
 import { ThemeToggle } from '@/features/theme/ThemeToggle';
 import { LanguageSwitch } from '@/i18n/LanguageSwitch';
 import { useLanguage } from '@/i18n/languageContext';
+import { useResumeUrl } from '@/i18n/useResumeUrl';
 import { cn } from '@/lib/utils';
 
 interface HeaderProps {
@@ -31,6 +31,7 @@ export function Header({ onOpenCommand }: HeaderProps) {
   const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const { t } = useLanguage();
+  const resumeUrl = useResumeUrl();
   const { audience } = useAudience();
 
   const emphasizedPaths: Record<string, string[]> = {
@@ -58,11 +59,11 @@ export function Header({ onOpenCommand }: HeaderProps) {
           aria-label="Yuri Cardoso — início"
           className="inline-flex min-h-[44px] items-center rounded-lg pr-2 text-ink transition-opacity hover:opacity-80"
         >
-          <Logo size="md" showName nameClassName="hidden sm:inline" />
+          <Logo size="md" showName nameClassName="hidden whitespace-nowrap sm:inline" />
         </Link>
 
         {/* Desktop navigation */}
-        <nav aria-label={t('nav.main')} className="hidden items-center gap-1 md:flex">
+        <nav aria-label={t('nav.main')} className="hidden items-center gap-1 lg:flex">
           {navItems.map(({ href, labelKey }) => {
             const active = isActive(href);
             const emphasized = emphasizedPaths[audience]?.includes(href);
@@ -72,7 +73,7 @@ export function Header({ onOpenCommand }: HeaderProps) {
                 href={href}
                 aria-current={active ? 'page' : undefined}
                 className={cn(
-                  'inline-flex min-h-[44px] items-center rounded-full px-3.5 text-sm transition-colors',
+                  'inline-flex min-h-[44px] items-center whitespace-nowrap rounded-full px-2.5 text-sm transition-colors xl:px-3.5',
                   active
                     ? 'bg-accent-soft font-semibold text-accent'
                     : emphasized
@@ -88,17 +89,16 @@ export function Header({ onOpenCommand }: HeaderProps) {
 
         {/* Global controls */}
         <div className="flex items-center gap-2">
-          <AudienceSwitch compact idSuffix="desktop-nav" className="hidden md:inline-flex" />
+          <AudienceSwitch compact idSuffix="desktop-nav" className="hidden lg:inline-flex" />
 
           <button
             type="button"
             onClick={onOpenCommand}
             aria-label={t('command.trigger')}
-            className="hidden min-h-[44px] cursor-pointer items-center gap-2 rounded-full border border-line bg-surface px-3 text-xs font-medium text-muted transition-colors hover:border-line-strong hover:bg-raised hover:text-ink lg:inline-flex"
+            className="hidden min-h-[44px] min-w-[44px] cursor-pointer items-center justify-center gap-2 rounded-full border border-line bg-surface px-3 text-xs font-medium text-muted transition-colors hover:border-line-strong hover:bg-raised hover:text-ink lg:inline-flex"
           >
             <Search size={14} aria-hidden="true" />
-            <span className="hidden xl:inline">{t('command.trigger')}</span>
-            <kbd className="rounded border border-line bg-canvas px-1.5 py-0.5 font-mono text-[11px] text-muted">
+            <kbd className="hidden xl:inline-block rounded border border-line bg-canvas px-1.5 py-0.5 font-mono text-[11px] text-muted">
               {t('command.shortcut')}
             </kbd>
           </button>
@@ -111,7 +111,7 @@ export function Header({ onOpenCommand }: HeaderProps) {
             onClick={() => setMobileMenuOpen(true)}
             aria-label={t('nav.openMenu')}
             aria-expanded={mobileMenuOpen}
-            className="inline-flex min-h-[44px] min-w-[44px] cursor-pointer items-center justify-center rounded-full border border-line bg-surface text-ink transition-colors hover:bg-raised md:hidden"
+            className="inline-flex min-h-[44px] min-w-[44px] cursor-pointer items-center justify-center rounded-full border border-line bg-surface text-ink transition-colors hover:bg-raised lg:hidden"
           >
             <Menu size={18} aria-hidden="true" />
           </button>
@@ -174,7 +174,7 @@ export function Header({ onOpenCommand }: HeaderProps) {
             </div>
 
             <Button asChild variant="outline" className="w-full">
-              <a href={profile.resumeUrl} download>
+              <a href={resumeUrl} download>
                 <FileDown size={16} aria-hidden="true" />
                 <span>{t('resume.download')}</span>
               </a>

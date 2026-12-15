@@ -1,7 +1,10 @@
 
 import type { Metadata } from 'next';
 import { Suspense } from 'react';
-import { ProjectsCatalog } from '@/components/sections/projects-catalog';
+import {
+  ProjectsCatalog,
+  ProjectsCatalogFallback,
+} from '@/components/sections/projects-catalog';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/projetos' },
@@ -12,13 +15,7 @@ export const metadata: Metadata = {
 
 export default function ProjectsPage() {
   return (
-    <Suspense
-      fallback={
-        <main className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-          <p className="text-sm text-muted">Carregando projetos...</p>
-        </main>
-      }
-    >
+    <Suspense fallback={<ProjectsCatalogFallback />}>
       <ProjectsCatalog />
     </Suspense>
   );

@@ -7,7 +7,6 @@ import {
   Bot,
   Loader2,
   Send,
-  Sparkles,
   Square,
   Trash2,
   User,
@@ -59,7 +58,7 @@ function parseErrorMessage(error: Error | undefined, isEn: boolean): string | nu
 }
 
 export function PortfolioAssistant() {
-  const { open, setOpen, openAssistant } = useAssistant();
+  const { open, setOpen } = useAssistant();
   const { language } = useLanguage();
   const isEn = language === 'en-US';
   const [input, setInput] = useState('');
@@ -99,18 +98,7 @@ export function PortfolioAssistant() {
   const suggestions = SUGGESTED_QUESTIONS[language];
 
   return (
-    <>
-      <button
-        type="button"
-        onClick={openAssistant}
-        aria-label={isEn ? 'Open AI Portfolio Assistant' : 'Abrir Assistente de IA do Portfólio'}
-        className="fixed bottom-5 right-5 z-40 inline-flex min-h-[48px] cursor-pointer items-center gap-2 rounded-full border border-line-strong bg-raised px-4 py-2.5 text-xs font-semibold text-ink shadow-lg transition-all hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-      >
-        <Sparkles size={15} className="text-accent" aria-hidden="true" />
-        <span>{isEn ? 'Ask AI' : 'Assistente IA'}</span>
-      </button>
-
-      <Sheet open={open} onOpenChange={setOpen}>
+    <Sheet open={open} onOpenChange={setOpen}>
         <SheetContent side="right" className="flex h-full w-full flex-col gap-0 p-0 sm:max-w-md">
           <SheetHeader className="border-b border-line px-5 py-4 pr-14">
             <div className="flex items-center justify-between gap-2">
@@ -277,6 +265,5 @@ export function PortfolioAssistant() {
           </form>
         </SheetContent>
       </Sheet>
-    </>
   );
 }
