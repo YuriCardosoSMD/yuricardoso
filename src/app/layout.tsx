@@ -102,7 +102,7 @@ const personJsonLd = {
     addressCountry: 'BR',
   },
   sameAs: [
-    'https://www.linkedin.com/in/yuri-da-silva-cardoso-515886215/',
+    'https://www.linkedin.com/in/yuri-scardoso/',
     'https://github.com/YuriCardosoSMD',
   ],
 };

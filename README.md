@@ -10,7 +10,7 @@
 
 Portfólio pessoal e vitrine técnica de **Yuri Cardoso**, migrado de uma SPA em Vite para uma aplicação **Full Stack & AI** em produção com **Next.js 16 (App Router)**, **React 19**, **TypeScript (`strict: true`)**, **Tailwind CSS v4**, **shadcn/ui**, **Zod + Server Actions + Resend** e **Vercel AI SDK**.
 
-[**Acessar Portfólio**](https://yuricardososmd.github.io) · [**Baixar Currículo (PDF)**](./public/curriculo-yuri-cardoso.pdf) · [**LinkedIn**](https://www.linkedin.com/in/yuri-da-silva-cardoso-515886215/)
+[**Acessar Portfólio**](https://yuricardososmd.github.io) · [**Baixar Currículo (PDF)**](./public/curriculo-yuri-cardoso.pdf) · [**LinkedIn**](https://www.linkedin.com/in/yuri-scardoso/)
 
 ![Preview do Portfólio Yuri Cardoso](./public/og-image.png)
 
@@ -163,5 +163,5 @@ Acesse `http://localhost:3000` no navegador.
 **Yuri Cardoso** — Desenvolvedor Full Stack  
 - E-mail: `yu.cardoso10@gmail.com`
 - Currículo: [`curriculo-yuri-cardoso.pdf`](./public/curriculo-yuri-cardoso.pdf)
-- LinkedIn: [linkedin.com/in/yuri-da-silva-cardoso-515886215](https://www.linkedin.com/in/yuri-da-silva-cardoso-515886215/)
+- LinkedIn: [linkedin.com/in/yuri-da-silva-cardoso-515886215](https://www.linkedin.com/in/yuri-scardoso/)
 

@@ -12641,7 +12641,7 @@ const personJsonLd = {
     addressCountry: 'BR',
   },
   sameAs: [
-    'https://www.linkedin.com/in/yuri-da-silva-cardoso-515886215/',
+    'https://www.linkedin.com/in/yuri-scardoso/',
     'https://github.com/YuriCardosoSMD',
   ],
 };
@@ -15857,10 +15857,10 @@ export const profile = {
   name: 'Yuri Cardoso',
   monogram: 'YC',
   email: 'yu.cardoso10@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/yuri-da-silva-cardoso-515886215/',
+  linkedin: 'https://www.linkedin.com/in/yuri-scardoso/',
   whatsapp: 'https://wa.me/5585996855241',
   whatsappDisplay: '(85) 99685-5241',
-  github: 'https://github.com/YuriCardosoSMD?tab=repositories',
+  github: 'https://github.com/YuriCardosoSMD',
   city: 'Fortaleza, CE',
   heroVisual: 'schematic' as HeroVisualMode,
   photoUrl: '/assets/foto.jpeg',
@@ -17263,7 +17263,7 @@ describe('ThemeProvider & ThemeToggle', () => {
 
 Portfólio pessoal e vitrine técnica de **Yuri Cardoso**, migrado de uma SPA em Vite para uma aplicação **Full Stack & AI** em produção com **Next.js 16 (App Router)**, **React 19**, **TypeScript (`strict: true`)**, **Tailwind CSS v4**, **shadcn/ui**, **Zod + Server Actions + Resend** e **Vercel AI SDK**.
 
-[**Acessar Portfólio**](https://yuricardososmd.github.io) · [**Baixar Currículo (PDF)**](./public/curriculo-yuri-cardoso.pdf) · [**LinkedIn**](https://www.linkedin.com/in/yuri-da-silva-cardoso-515886215/)
+[**Acessar Portfólio**](https://yuricardososmd.github.io) · [**Baixar Currículo (PDF)**](./public/curriculo-yuri-cardoso.pdf) · [**LinkedIn**](https://www.linkedin.com/in/yuri-scardoso/)
 
 ![Preview do Portfólio Yuri Cardoso](./public/og-image.png)
 
@@ -17416,7 +17416,7 @@ Acesse `http://localhost:3000` no navegador.
 **Yuri Cardoso** — Desenvolvedor Full Stack  
 - E-mail: `yu.cardoso10@gmail.com`
 - Currículo: [`curriculo-yuri-cardoso.pdf`](./public/curriculo-yuri-cardoso.pdf)
-- LinkedIn: [linkedin.com/in/yuri-da-silva-cardoso-515886215](https://www.linkedin.com/in/yuri-da-silva-cardoso-515886215/)
+- LinkedIn: [linkedin.com/in/yuri-da-silva-cardoso-515886215](https://www.linkedin.com/in/yuri-scardoso/)
 ````
 
 ## File: src/features/projects/previews/ProjectVisual.tsx
