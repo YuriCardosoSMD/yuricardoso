@@ -25,7 +25,7 @@ export const serviceOffers: ServiceOffer[] = [
       'services.offer.systems.d2',
       'services.offer.systems.d3',
     ],
-    relatedProjectSlugs: ['sistema-de-estoque', 'api-clientes-viacep', 'almoxarifado-saas', 'pulso-fortaleza'],
+    relatedProjectSlugs: ['sistema-iprede', 'sistema-de-estoque', 'api-clientes-viacep', 'almoxarifado-saas', 'pulso-fortaleza'],
   },
   {
     id: 'ai',

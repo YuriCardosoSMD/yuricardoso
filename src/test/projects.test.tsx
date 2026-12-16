@@ -72,4 +72,17 @@ describe('Projects showcase & real public assets', () => {
       expect(proj!.liveUrl).toBeUndefined();
     }
   });
+
+  it('destaca o sistema-iprede como 1º projeto em destaque privado sem links públicos', () => {
+    expect(featuredProjects[0]?.slug).toBe('sistema-iprede');
+    const iprede = projects.find((p) => p.slug === 'sistema-iprede');
+    expect(iprede).toBeDefined();
+    expect(iprede!.tier).toBe('case-study');
+    expect(iprede!.status).toBe('published');
+    expect(iprede!.featured).toBe(true);
+    expect(iprede!.repoUrl).toBeUndefined();
+    expect(iprede!.liveUrl).toBeUndefined();
+    expect(iprede!.demoUrl).toBeUndefined();
+    expect(iprede!.resultsKeys).toBeUndefined();
+  });
 });

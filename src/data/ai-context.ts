@@ -49,6 +49,9 @@ export function buildPortfolioContext(): string {
       project.aiUsage
         ? `  Uso de IA: ${ptBR[`projects.aiUsage.${project.aiUsage}`]} — ${ptBR[`projects.aiUsage.${project.aiUsage}.desc`]}`
         : null,
+      project.status === 'published' && !project.repoUrl
+        ? '  Repositório: Código privado (sem link público)'
+        : null,
       links ? `  Links: ${links}` : null,
     ]
       .filter(Boolean)

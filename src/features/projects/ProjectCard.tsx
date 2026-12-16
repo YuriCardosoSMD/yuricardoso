@@ -1,7 +1,7 @@
 
 'use client';
 
-import { ArrowUpRight, Code2, ExternalLink } from 'lucide-react';
+import { ArrowUpRight, Code2, ExternalLink, Lock } from 'lucide-react';
 import Link from 'next/link';
 import type { MouseEvent } from 'react';
 import { Badge } from '@/components/ui/badge';
@@ -119,7 +119,7 @@ export function ProjectCard({
           </a>
         )}
 
-        {project.repoUrl && (
+        {project.repoUrl ? (
           <a
             href={project.repoUrl}
             target="_blank"
@@ -129,6 +129,13 @@ export function ProjectCard({
             <Code2 size={14} aria-hidden="true" />
             <span>{t('projects.action.code')}</span>
           </a>
+        ) : (
+          !isComingSoon && (
+            <Badge variant="secondary" className="min-h-[32px] gap-1.5 px-3">
+              <Lock size={12} aria-hidden="true" />
+              <span>{t('projects.action.privateCode')}</span>
+            </Badge>
+          )
         )}
       </div>
     </article>

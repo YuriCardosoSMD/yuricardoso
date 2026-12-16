@@ -177,6 +177,7 @@ export const ptBR = {
   'projects.action.details': 'Detalhes',
   'projects.action.demo': 'Testar no navegador',
   'projects.action.code': 'Ver código',
+  'projects.action.privateCode': 'Código privado',
   'projects.drawer.problem': 'Problema e contexto',
   'projects.drawer.proposal': 'Proposta planejada',
   'projects.drawer.role': 'Meu papel',
@@ -189,6 +190,24 @@ export const ptBR = {
   'projects.drawer.discussIdea': 'Conversar sobre este projeto',
 
   // Projetos individuais (14 reais + 4 conceituais)
+  'project.iprede.title': 'Sistema IPREDE (UFC)',
+  'project.iprede.summary':
+    'Sistema web de gestão de projetos sociais, notas fiscais, setores, tarefas e calendário, desenvolvido em equipe em um projeto de extensão da UFC para o IPREDE.',
+  'project.iprede.problem':
+    'A instituição precisava controlar as notas fiscais vinculadas a cada projeto e setor e acompanhar orçamento, metas, prazos e tarefas em um só lugar.',
+  'project.iprede.role':
+    'Desenvolvedor back-end em uma equipe de extensão universitária, trabalhando na API REST, nas regras de negócio, na autenticação e na integração com Firestore e Backblaze B2.',
+  'project.iprede.arch':
+    'API REST em Node.js/Express 5 organizada em módulos (controller, service, repository, validation), com Cloud Firestore para persistência, Firebase Authentication para login e sessões, e Backblaze B2 (compatível com S3) para os comprovantes, acessados por links temporários. O front-end em React 19 + Material UI consome a API.',
+  'project.iprede.h1':
+    'Status das notas fiscais (A vencer, Vencido, Pago) calculado automaticamente, com orçamento real dos projetos atualizado em transações do Firestore',
+  'project.iprede.h2':
+    'Controle de acesso por perfil (Gestor/Comum) e por liderança de projeto, rate limit no login e na recuperação de senha, e API documentada com Swagger/OpenAPI 3',
+  'project.iprede.h3':
+    'Calendário que agrega eventos, prazos de tarefas e metas, notificações por usuário, exportação de relatórios e testes automatizados com o Node Test Runner',
+  'project.iprede.alt':
+    'Tela inicial do Sistema IPREDE com cinco cartões de resumo para Projetos, Notas fiscais, Setores, Calendário e Tarefas',
+
   'project.stock.title': 'Sistema de Estoque',
   'project.stock.summary':
     'Controle de estoque em tempo real com reserva por projeto e leitura de QR Code pela câmera.',
@@ -251,6 +270,8 @@ export const ptBR = {
     'Erros padronizados com ProblemDetail (RFC 7807), Bean Validation e OpenAPI/Swagger com exemplos de 400, 404 e 502',
   'project.viacep.h3':
     'Cache de CEP com tratamento de condição de corrida, testes unitários e de integração, cobertura JaCoCo, CI no GitHub Actions e Docker',
+  'project.viacep.alt':
+    'Interface web da API de Clientes com formulário de cadastro por CEP, pré-visualização de endereço e tabela de clientes',
 
   'project.budgetai.title': 'API Inteligente de Orçamento (BudgetAI)',
   'project.budgetai.summary':
@@ -285,6 +306,8 @@ export const ptBR = {
     'Planos FREE/PRO com controle de uso e limite de 5 cartas de apresentação por análise',
   'project.curriculoia.h3':
     'Autenticação própria, tema claro/escuro, estados de loading/erro/not-found, impressão da análise e testes com Vitest',
+  'project.curriculoia.alt':
+    'Página inicial do CurrículoIA com prévia de diagnóstico ATS, pontuação de aderência e palavras-chave ausentes',
 
   // 4 projetos conceituais (todos 'coming-soon')
   'project.copilot.title': 'Curadoria Copilot',
@@ -522,6 +545,8 @@ export const ptBR = {
   'tag.genai': 'IA Generativa',
   'tag.ats': 'ATS',
   'tag.saas': 'SaaS',
+  'tag.express': 'Express',
+  'tag.teamwork': 'Trabalho em equipe',
 
   // Serviços
   'services.page.title': 'Serviços e soluções sob medida',

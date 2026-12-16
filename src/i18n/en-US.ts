@@ -179,6 +179,7 @@ export const enUS = {
   'projects.action.details': 'Details',
   'projects.action.demo': 'Live demo',
   'projects.action.code': 'View code',
+  'projects.action.privateCode': 'Private code',
   'projects.drawer.problem': 'Problem & context',
   'projects.drawer.proposal': 'Planned proposal',
   'projects.drawer.role': 'My role',
@@ -191,6 +192,24 @@ export const enUS = {
   'projects.drawer.discussIdea': 'Discuss this project',
 
   // Individual projects
+  'project.iprede.title': 'IPREDE System (UFC)',
+  'project.iprede.summary':
+    'Web system for managing social projects, invoices, departments, tasks, and a shared calendar, built as a team in a UFC university outreach project for IPREDE.',
+  'project.iprede.problem':
+    'The institution needed to track invoices tied to each project and department while monitoring budgets, goals, deadlines, and tasks in one place.',
+  'project.iprede.role':
+    'Back-end developer on a university outreach team, working on the REST API, business rules, authentication, and integrations with Firestore and Backblaze B2.',
+  'project.iprede.arch':
+    'Modular Node.js/Express 5 REST API (controller, service, repository, validation), with Cloud Firestore for persistence, Firebase Authentication for login and sessions, and S3-compatible Backblaze B2 for receipts accessed via temporary signed links. A React 19 + Material UI front-end consumes the API.',
+  'project.iprede.h1':
+    'Invoice statuses (Due soon, Overdue, Paid) computed automatically, with actual project budgets updated inside Firestore transactions',
+  'project.iprede.h2':
+    'Role-based (Manager/Standard) and project-lead access control, rate limiting on login and password recovery, and Swagger/OpenAPI 3 API documentation',
+  'project.iprede.h3':
+    'Calendar aggregating events, task deadlines, and goals, per-user notifications, report exports, and automated tests with the Node Test Runner',
+  'project.iprede.alt':
+    'IPREDE System home screen showing five summary cards for Projects, Invoices, Departments, Calendar, and Tasks',
+
   'project.stock.title': 'Inventory Management System',
   'project.stock.summary':
     'Real-time inventory control with project reservations and camera-based QR Code scanning.',
@@ -253,6 +272,8 @@ export const enUS = {
     'Standardized errors with ProblemDetail (RFC 7807), Bean Validation, and OpenAPI/Swagger docs with 400, 404, and 502 examples',
   'project.viacep.h3':
     'ZIP cache with race-condition handling, unit and integration tests, JaCoCo coverage, GitHub Actions CI, and Docker/docker-compose',
+  'project.viacep.alt':
+    'Client API web interface with ZIP-based registration form, address preview, and client table',
 
   'project.budgetai.title': 'Smart Budget API (BudgetAI)',
   'project.budgetai.summary':
@@ -287,6 +308,8 @@ export const enUS = {
     'FREE/PRO plans with usage tracking and a limit of 5 cover letters per analysis',
   'project.curriculoia.h3':
     'Custom authentication, light/dark theme, loading/error/not-found states, printable reports, and Vitest test suite',
+  'project.curriculoia.alt':
+    'CurrículoIA homepage showing an ATS diagnostic preview, match score gauge, and missing keywords',
 
   // 4 conceptual projects (all 'coming-soon')
   'project.copilot.title': 'Curadoria Copilot',
@@ -524,6 +547,8 @@ export const enUS = {
   'tag.genai': 'Generative AI',
   'tag.ats': 'ATS',
   'tag.saas': 'SaaS',
+  'tag.express': 'Express',
+  'tag.teamwork': 'Teamwork',
 
   // Services
   'services.page.title': 'Services & tailored builds',

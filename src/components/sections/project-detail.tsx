@@ -1,7 +1,7 @@
 
 'use client';
 
-import { ArrowLeft, ArrowRight, Code2, ExternalLink, Info, Target } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Code2, ExternalLink, Info, Lock, Target } from 'lucide-react';
 import Link from 'next/link';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
@@ -179,13 +179,20 @@ export function ProjectDetailView({ project }: ProjectDetailViewProps) {
           </Button>
         )}
 
-        {project.repoUrl && (
+        {project.repoUrl ? (
           <Button asChild variant="outline">
             <a href={project.repoUrl} target="_blank" rel="noopener noreferrer">
               <Code2 size={15} aria-hidden="true" />
               <span>{t('projects.action.code')}</span>
             </a>
           </Button>
+        ) : (
+          !isComingSoon && (
+            <Badge variant="secondary" className="min-h-[36px] gap-1.5 px-3.5 text-xs">
+              <Lock size={13} aria-hidden="true" />
+              <span>{t('projects.action.privateCode')}</span>
+            </Badge>
+          )
         )}
 
         {isComingSoon && (

@@ -3,7 +3,10 @@
 import landingPageImg from '../assets/atividade-landingpage.webp';
 import profileCardImg from '../assets/Cartao_de_Perfil_Responsivo.webp';
 import estoqueImg from '../assets/projeto-estoque.webp';
+import ipredeImg from '../assets/projeto-iprede.webp';
+import viacepImg from '../assets/projeto-viacep.webp';
 import budgetAiImg from '../assets/projeto-budgetai.webp';
+import curriculoIaImg from '../assets/projeto-curriculoia.webp';
 import diffusionImg from '../assets/projeto-diffusion.webp';
 import mandacaruImg from '../assets/projeto-mandacaru.webp';
 import portfolioImg from '../assets/projeto-portfolio.webp';
@@ -23,6 +26,27 @@ export const demoRepo = (folder: string) => `${profile.demosRepoBase}/${folder}`
 
 export const projects: Project[] = [
   // 1-3: Estudos de caso publicados
+  {
+    slug: 'sistema-iprede',
+    tier: 'case-study',
+    status: 'published',
+    aiUsage: 'assisted',
+    categories: ['web-fullstack'],
+    techSlugs: ['nodejs', 'javascript', 'react', 'firebase'],
+    titleKey: 'project.iprede.title',
+    summaryKey: 'project.iprede.summary',
+    problemKey: 'project.iprede.problem',
+    roleKey: 'project.iprede.role',
+    architectureNoteKey: 'project.iprede.arch',
+    highlightsKeys: ['project.iprede.h1', 'project.iprede.h2', 'project.iprede.h3'],
+    tagsKeys: ['tag.nodejs', 'tag.express', 'tag.firebase', 'tag.swagger', 'tag.teamwork'],
+    preview: 'image',
+    image: ipredeImg,
+    altKey: 'project.iprede.alt',
+    featured: true,
+    year: '2026',
+    architectureNodes: ['React + MUI', 'Express API', 'Firestore + Auth', 'Backblaze B2'],
+  },
   {
     slug: 'sistema-de-estoque',
     tier: 'case-study',
@@ -64,7 +88,6 @@ export const projects: Project[] = [
     altKey: 'project.portfolio.alt',
     liveUrl: 'https://yuricardososmd.github.io',
     repoUrl: 'https://github.com/YuriCardosoSMD/YuriCardosoSMD.github.io',
-    featured: true,
     year: '2026',
     architectureNodes: ['Next.js App Router', 'Design Tokens', 'i18n Typed', 'AI Route + Gemini'],
   },
@@ -126,7 +149,9 @@ export const projects: Project[] = [
     architectureNoteKey: 'project.viacep.arch',
     highlightsKeys: ['project.viacep.h1', 'project.viacep.h2', 'project.viacep.h3'],
     tagsKeys: ['tag.java', 'tag.springBoot', 'tag.openfeign', 'tag.designPatterns', 'tag.swagger'],
-    preview: 'blueprint-viacep',
+    preview: 'image',
+    image: viacepImg,
+    altKey: 'project.viacep.alt',
     repoUrl: 'https://github.com/YuriCardosoSMD/API_de_Clientes_com_ViaCEP',
     year: '2026',
     architectureNodes: ['REST Controller', 'EnderecoResolver', 'CEP Chain', 'ViaCEP → BrasilAPI'],
@@ -166,7 +191,9 @@ export const projects: Project[] = [
     architectureNoteKey: 'project.curriculoia.arch',
     highlightsKeys: ['project.curriculoia.h1', 'project.curriculoia.h2', 'project.curriculoia.h3'],
     tagsKeys: ['tag.nextjs', 'tag.prisma', 'tag.genai', 'tag.ats', 'tag.saas'],
-    preview: 'blueprint-curriculoia',
+    preview: 'image',
+    image: curriculoIaImg,
+    altKey: 'project.curriculoia.alt',
     repoUrl: 'https://github.com/YuriCardosoSMD/CurriculoIA_ATS_Checker',
     year: '2026',
     architectureNodes: ['Next.js App Router', 'AI + Heuristic', 'Prisma ORM', 'Auth + Plans'],

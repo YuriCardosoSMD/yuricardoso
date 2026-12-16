@@ -187,8 +187,6 @@ export function ProjectVisual({ project, className, priority = false }: ProjectV
     'blueprint-helpdesk': 'RAG WORKER',
     'blueprint-pulso': 'POLARS + DUCKDB',
     'blueprint-saas': 'TRPC + DRIZZLE',
-    'blueprint-viacep': 'SPRING + FEIGN',
-    'blueprint-curriculoia': 'NEXT + PRISMA',
   };
 
   return (

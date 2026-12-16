@@ -21,9 +21,7 @@ export type ProjectPreviewKind =
   | 'blueprint-copilot'
   | 'blueprint-helpdesk'
   | 'blueprint-pulso'
-  | 'blueprint-saas'
-  | 'blueprint-viacep'
-  | 'blueprint-curriculoia';
+  | 'blueprint-saas';
 
 /**
  * Como o projeto foi desenvolvido em relação ao uso de IA:
