@@ -133,6 +133,8 @@ export const enUS = {
   'stack.item.llmrag.context': 'Embeddings, pgvector & agents · Curadoria Copilot',
   'stack.item.dataeng.context': 'Polars & DuckDB pipelines · Pulso Fortaleza',
   'stack.item.trpc.context': 'Typed multi-tenant APIs · Almoxarifado SaaS',
+  'stack.item.nextjs.context': 'App Router, API routes & Prisma ORM · Portfolio & CurrículoIA',
+  'stack.item.javaspring.context': 'REST APIs, OpenFeign, Spring AI & Flyway · ViaCEP & BudgetAI',
   'stack.filterHint': 'Filter projects',
 
   // Projects - page, filters, drawer
@@ -235,6 +237,56 @@ export const enUS = {
   'project.diffusion.h2': 'Security with CSP, SRI (sha384), token hashing, invitation system, and per-IP rate limiting',
   'project.diffusion.h3': 'Multi-tab sync (outbox) and performance indexes',
   'project.diffusion.alt': 'Diffusion login screen with student and teacher access',
+
+  'project.viacep.title': 'Client API with ViaCEP',
+  'project.viacep.summary':
+    'Spring Boot REST API for client management with automatic ZIP-based address lookup via ViaCEP and fallback to BrasilAPI.',
+  'project.viacep.problem':
+    'Prevent manual address typos and keep client registration working when an external ZIP code provider goes down.',
+  'project.viacep.role':
+    'Architecture and implementation of the Java/Spring Boot API, fallback provider chain, OpenAPI docs, tests, Docker setup, and static UI served at /static.',
+  'project.viacep.arch':
+    'REST controllers call ClienteService and EnderecoResolver (local DB cache), delegating to CepProviderChain (configurable Strategy via cep.providers=viacep,brasilapi) with OpenFeign clients plus a vanilla HTML/CSS/JS light/dark UI served at /static.',
+  'project.viacep.h1':
+    'Applied Design Patterns: Strategy (ZIP providers), Facade, Proxy, and Singleton',
+  'project.viacep.h2':
+    'Standardized errors with ProblemDetail (RFC 7807), Bean Validation, and OpenAPI/Swagger docs with 400, 404, and 502 examples',
+  'project.viacep.h3':
+    'ZIP cache with race-condition handling, unit and integration tests, JaCoCo coverage, GitHub Actions CI, and Docker/docker-compose',
+
+  'project.budgetai.title': 'Smart Budget API (BudgetAI)',
+  'project.budgetai.summary':
+    'Personal finance tracker with an AI assistant that checks balances and logs income and expenses via text or voice.',
+  'project.budgetai.problem':
+    'Logging everyday expenses adds friction; with the assistant, users can simply speak or type natural commands like "Log a $25 Uber ride".',
+  'project.budgetai.role':
+    'Full-stack development of the Spring Boot API with Spring AI (function calling, voice, and conversation memory), Flyway migrations, tests, and React + TypeScript dashboard.',
+  'project.budgetai.arch':
+    'React + Vite front-end (Recharts dashboard) connected to a Spring Boot API and BudgetAssistantService with tool calling (TransactionTools), conversation memory, and Flyway-migrated database (PostgreSQL profile ready).',
+  'project.budgetai.h1':
+    'Function-calling assistant (TransactionTools) executing real queries and transactions with per-conversation memory',
+  'project.budgetai.h2':
+    'Voice commands with in-browser recording (MediaRecorder), transcription (speech-to-text), and spoken replies (text-to-speech)',
+  'project.budgetai.h3':
+    'Income, expense, and balance dashboard with category/monthly charts, period filters, AI rate limiting, and CI-backed tests',
+  'project.budgetai.alt':
+    'BudgetAI dark dashboard showing financial summary, charts, and AI assistant',
+
+  'project.curriculoia.title': 'CurrículoIA (ATS Checker)',
+  'project.curriculoia.summary':
+    'SaaS that compares a resume against a job description, scores ATS compatibility, and generates AI cover letters.',
+  'project.curriculoia.problem':
+    'Candidates get filtered out by ATS screeners without knowing which keywords and skills are missing from their resume.',
+  'project.curriculoia.role':
+    'Full-stack development in Next.js App Router, AI analysis layer with heuristic fallback, Prisma modeling, session auth, plan limits, and tests.',
+  'project.curriculoia.arch':
+    'Next.js App Router (/api/analyze, /api/cover-letter, and /api/plan routes) with dedicated prompts and heuristic fallback, Prisma ORM (SQLite in dev, PostgreSQL in production), and middleware-backed session auth.',
+  'project.curriculoia.h1':
+    'Score gauge analysis with strengths, gaps, copyable missing keywords, actionable suggestions, and searchable history',
+  'project.curriculoia.h2':
+    'FREE/PRO plans with usage tracking and a limit of 5 cover letters per analysis',
+  'project.curriculoia.h3':
+    'Custom authentication, light/dark theme, loading/error/not-found states, printable reports, and Vitest test suite',
 
   // 4 conceptual projects (all 'coming-soon')
   'project.copilot.title': 'Curadoria Copilot',
@@ -459,6 +511,19 @@ export const enUS = {
   'tag.i18n': 'i18n',
   'tag.audio': 'Audio API',
   'tag.darkMode': 'Dark mode',
+  'tag.java': 'Java',
+  'tag.springBoot': 'Spring Boot',
+  'tag.openfeign': 'OpenFeign',
+  'tag.designPatterns': 'Design Patterns',
+  'tag.swagger': 'Swagger',
+  'tag.springAi': 'Spring AI',
+  'tag.voice': 'Voice',
+  'tag.functionCalling': 'Function Calling',
+  'tag.nextjs': 'Next.js',
+  'tag.prisma': 'Prisma',
+  'tag.genai': 'Generative AI',
+  'tag.ats': 'ATS',
+  'tag.saas': 'SaaS',
 
   // Services
   'services.page.title': 'Services & tailored builds',

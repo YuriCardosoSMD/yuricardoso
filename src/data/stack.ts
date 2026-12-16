@@ -12,6 +12,12 @@ export const stackGroups: StackGroup[] = [
         filterTech: 'react',
       },
       {
+        slug: 'nextjs',
+        name: 'Next.js & Prisma',
+        contextKey: 'stack.item.nextjs.context',
+        filterTech: 'nextjs',
+      },
+      {
         slug: 'typescript',
         name: 'TypeScript',
         contextKey: 'stack.item.typescript.context',
@@ -46,6 +52,12 @@ export const stackGroups: StackGroup[] = [
         name: 'Node.js',
         contextKey: 'stack.item.nodejs.context',
         filterTech: 'nodejs',
+      },
+      {
+        slug: 'java-spring',
+        name: 'Java & Spring Boot',
+        contextKey: 'stack.item.javaspring.context',
+        filterTech: 'java',
       },
       {
         slug: 'firebase',

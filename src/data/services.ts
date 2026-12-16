@@ -25,7 +25,7 @@ export const serviceOffers: ServiceOffer[] = [
       'services.offer.systems.d2',
       'services.offer.systems.d3',
     ],
-    relatedProjectSlugs: ['sistema-de-estoque', 'almoxarifado-saas', 'pulso-fortaleza'],
+    relatedProjectSlugs: ['sistema-de-estoque', 'api-clientes-viacep', 'almoxarifado-saas', 'pulso-fortaleza'],
   },
   {
     id: 'ai',
@@ -38,7 +38,7 @@ export const serviceOffers: ServiceOffer[] = [
       'services.offer.ai.d2',
       'services.offer.ai.d3',
     ],
-    relatedProjectSlugs: ['curadoria-copilot', 'triagem-helpdesk-ia'],
+    relatedProjectSlugs: ['api-inteligente-orcamento', 'curriculoia-ats-checker', 'curadoria-copilot', 'triagem-helpdesk-ia'],
   },
 ];
 

@@ -54,4 +54,22 @@ describe('Projects showcase & real public assets', () => {
       }
     }
   });
+
+  it('inclui os três novos estudos de caso publicados com repositório e sem métricas ou liveUrl inventados', () => {
+    const newSlugs = [
+      'api-clientes-viacep',
+      'api-inteligente-orcamento',
+      'curriculoia-ats-checker',
+    ];
+
+    for (const slug of newSlugs) {
+      const proj = projects.find((p) => p.slug === slug);
+      expect(proj).toBeDefined();
+      expect(proj!.tier).toBe('case-study');
+      expect(proj!.status).toBe('published');
+      expect(proj!.repoUrl).toMatch(/^https:\/\/github\.com\//);
+      expect(proj!.resultsKeys).toBeUndefined();
+      expect(proj!.liveUrl).toBeUndefined();
+    }
+  });
 });

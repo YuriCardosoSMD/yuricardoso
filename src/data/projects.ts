@@ -3,6 +3,7 @@
 import landingPageImg from '../assets/atividade-landingpage.webp';
 import profileCardImg from '../assets/Cartao_de_Perfil_Responsivo.webp';
 import estoqueImg from '../assets/projeto-estoque.webp';
+import budgetAiImg from '../assets/projeto-budgetai.webp';
 import diffusionImg from '../assets/projeto-diffusion.webp';
 import mandacaruImg from '../assets/projeto-mandacaru.webp';
 import portfolioImg from '../assets/projeto-portfolio.webp';
@@ -110,6 +111,65 @@ export const projects: Project[] = [
     featured: true,
     year: '2026',
     architectureNodes: ['SPA Web', 'Supabase RPCs', 'PostgreSQL', 'CSP + SRI'],
+  },
+  {
+    slug: 'api-clientes-viacep',
+    tier: 'case-study',
+    status: 'published',
+    aiUsage: 'assisted',
+    categories: ['web-fullstack'],
+    techSlugs: ['java', 'spring', 'sql'],
+    titleKey: 'project.viacep.title',
+    summaryKey: 'project.viacep.summary',
+    problemKey: 'project.viacep.problem',
+    roleKey: 'project.viacep.role',
+    architectureNoteKey: 'project.viacep.arch',
+    highlightsKeys: ['project.viacep.h1', 'project.viacep.h2', 'project.viacep.h3'],
+    tagsKeys: ['tag.java', 'tag.springBoot', 'tag.openfeign', 'tag.designPatterns', 'tag.swagger'],
+    preview: 'blueprint-viacep',
+    repoUrl: 'https://github.com/YuriCardosoSMD/API_de_Clientes_com_ViaCEP',
+    year: '2026',
+    architectureNodes: ['REST Controller', 'EnderecoResolver', 'CEP Chain', 'ViaCEP → BrasilAPI'],
+  },
+  {
+    slug: 'api-inteligente-orcamento',
+    tier: 'case-study',
+    status: 'published',
+    aiUsage: 'assisted',
+    categories: ['web-fullstack', 'ai-automation'],
+    techSlugs: ['java', 'spring', 'react', 'typescript', 'ai', 'sql'],
+    titleKey: 'project.budgetai.title',
+    summaryKey: 'project.budgetai.summary',
+    problemKey: 'project.budgetai.problem',
+    roleKey: 'project.budgetai.role',
+    architectureNoteKey: 'project.budgetai.arch',
+    highlightsKeys: ['project.budgetai.h1', 'project.budgetai.h2', 'project.budgetai.h3'],
+    tagsKeys: ['tag.springAi', 'tag.react', 'tag.typescript', 'tag.voice', 'tag.functionCalling'],
+    preview: 'image',
+    image: budgetAiImg,
+    altKey: 'project.budgetai.alt',
+    repoUrl: 'https://github.com/YuriCardosoSMD/API_Inteligente_de_Orcamento',
+    year: '2026',
+    architectureNodes: ['React Dashboard', 'Spring Boot API', 'AI Tool Calling', 'Flyway + DB'],
+  },
+  {
+    slug: 'curriculoia-ats-checker',
+    tier: 'case-study',
+    status: 'published',
+    aiUsage: 'assisted',
+    categories: ['web-fullstack', 'ai-automation'],
+    techSlugs: ['nextjs', 'react', 'typescript', 'tailwind', 'ai'],
+    titleKey: 'project.curriculoia.title',
+    summaryKey: 'project.curriculoia.summary',
+    problemKey: 'project.curriculoia.problem',
+    roleKey: 'project.curriculoia.role',
+    architectureNoteKey: 'project.curriculoia.arch',
+    highlightsKeys: ['project.curriculoia.h1', 'project.curriculoia.h2', 'project.curriculoia.h3'],
+    tagsKeys: ['tag.nextjs', 'tag.prisma', 'tag.genai', 'tag.ats', 'tag.saas'],
+    preview: 'blueprint-curriculoia',
+    repoUrl: 'https://github.com/YuriCardosoSMD/CurriculoIA_ATS_Checker',
+    year: '2026',
+    architectureNodes: ['Next.js App Router', 'AI + Heuristic', 'Prisma ORM', 'Auth + Plans'],
   },
 
   // 4-7: Projetos conceituais estratégicos (TODOS 'coming-soon', sem links quebrados)

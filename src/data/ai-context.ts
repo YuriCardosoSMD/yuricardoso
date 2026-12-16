@@ -44,6 +44,7 @@ export function buildPortfolioContext(): string {
       `  Problema/Proposta: ${ptBR[project.problemKey]}`,
       `  Papel: ${ptBR[project.roleKey]}`,
       `  Arquitetura: ${ptBR[project.architectureNoteKey]}`,
+      `  Destaques: ${project.highlightsKeys.map((k) => ptBR[k]).join('; ')}`,
       `  Stack: ${project.techSlugs.join(', ')}`,
       project.aiUsage
         ? `  Uso de IA: ${ptBR[`projects.aiUsage.${project.aiUsage}`]} — ${ptBR[`projects.aiUsage.${project.aiUsage}.desc`]}`

@@ -131,6 +131,8 @@ export const ptBR = {
   'stack.item.llmrag.context': 'Embeddings, pgvector e agentes · Curadoria Copilot',
   'stack.item.dataeng.context': 'Pipelines com Polars e DuckDB · Pulso Fortaleza',
   'stack.item.trpc.context': 'Arquitetura multi-tenant tipada · Almoxarifado SaaS',
+  'stack.item.nextjs.context': 'App Router, API routes e Prisma ORM · Portfólio & CurrículoIA',
+  'stack.item.javaspring.context': 'APIs REST, OpenFeign, Spring AI e Flyway · ViaCEP & BudgetAI',
   'stack.filterHint': 'Filtrar projetos',
 
   // Projetos - página, filtros, drawer
@@ -233,6 +235,56 @@ export const ptBR = {
   'project.diffusion.h2': 'Segurança com CSP, SRI (sha384), hashing de tokens, sistema de convites e rate-limit por IP',
   'project.diffusion.h3': 'Sincronização multi-aba (outbox) e índices de desempenho',
   'project.diffusion.alt': 'Tela de login do Diffusion com acesso do aluno e do professor',
+
+  'project.viacep.title': 'API de Clientes com ViaCEP',
+  'project.viacep.summary':
+    'API REST em Spring Boot para cadastro de clientes com endereço preenchido automaticamente pelo CEP via ViaCEP e fallback para BrasilAPI.',
+  'project.viacep.problem':
+    'Evitar erros de digitação em endereços e manter o cadastro operando normalmente quando um provedor externo de CEP fica indisponível.',
+  'project.viacep.role':
+    'Arquitetura e implementação da API em Java/Spring Boot, cadeia de provedores com fallback, documentação OpenAPI, testes, Docker e interface estática em /static.',
+  'project.viacep.arch':
+    'Controllers REST acionam ClienteService e EnderecoResolver (cache local em banco), delegando ao CepProviderChain (Strategy configurável via cep.providers=viacep,brasilapi) com clientes OpenFeign e front-end estático (HTML/CSS/JS com tema claro/escuro) em /static.',
+  'project.viacep.h1':
+    'Design Patterns aplicados: Strategy (provedores de CEP), Facade, Proxy e Singleton',
+  'project.viacep.h2':
+    'Erros padronizados com ProblemDetail (RFC 7807), Bean Validation e OpenAPI/Swagger com exemplos de 400, 404 e 502',
+  'project.viacep.h3':
+    'Cache de CEP com tratamento de condição de corrida, testes unitários e de integração, cobertura JaCoCo, CI no GitHub Actions e Docker',
+
+  'project.budgetai.title': 'API Inteligente de Orçamento (BudgetAI)',
+  'project.budgetai.summary':
+    'Controle financeiro pessoal com assistente de IA que consulta saldo e registra receitas e despesas por texto ou voz.',
+  'project.budgetai.problem':
+    'Registrar gastos no dia a dia dá trabalho; com o assistente, basta falar ou digitar comandos naturais como "Registre um Uber de R$ 25".',
+  'project.budgetai.role':
+    'Desenvolvimento full-stack da API Spring Boot com Spring AI (function calling, voz e memória de conversa), migrations Flyway, testes e dashboard em React + TypeScript.',
+  'project.budgetai.arch':
+    'Front-end React + Vite (dashboard com Recharts) integrado à API Spring Boot e ao BudgetAssistantService com tool calling (TransactionTools), memória de conversa e banco versionado com migrations Flyway (perfil PostgreSQL disponível).',
+  'project.budgetai.h1':
+    'Assistente com function calling (TransactionTools) para consultas e lançamentos reais, com memória por conversa',
+  'project.budgetai.h2':
+    'Comandos por voz com gravação no navegador (MediaRecorder), transcrição (speech-to-text) e resposta falada (text-to-speech)',
+  'project.budgetai.h3':
+    'Dashboard de receitas, despesas e saldo com gráficos por categoria/mês, filtros de período, rate limit na IA e testes com CI',
+  'project.budgetai.alt':
+    'Dashboard escuro do BudgetAI com resumo financeiro, gráficos e assistente de IA',
+
+  'project.curriculoia.title': 'CurrículoIA (ATS Checker)',
+  'project.curriculoia.summary':
+    'SaaS que compara currículo e descrição da vaga, gera nota de compatibilidade ATS e cria cartas de apresentação com IA.',
+  'project.curriculoia.problem':
+    'Candidatos são eliminados por filtros ATS sem saber quais palavras-chave e competências estão faltando no currículo.',
+  'project.curriculoia.role':
+    'Desenvolvimento full-stack em Next.js App Router, camada de análise por IA com fallback heurístico, modelagem Prisma, autenticação por sessão, planos e testes.',
+  'project.curriculoia.arch':
+    'Next.js App Router (rotas /api/analyze, /api/cover-letter e /api/plan) com prompts dedicados e fallback heurístico, Prisma ORM (SQLite em dev e PostgreSQL em produção) e autenticação por sessão com middleware.',
+  'project.curriculoia.h1':
+    'Análise com nota (gauge), pontos fortes e fracos, palavras-chave ausentes copiáveis, sugestões e histórico pesquisável',
+  'project.curriculoia.h2':
+    'Planos FREE/PRO com controle de uso e limite de 5 cartas de apresentação por análise',
+  'project.curriculoia.h3':
+    'Autenticação própria, tema claro/escuro, estados de loading/erro/not-found, impressão da análise e testes com Vitest',
 
   // 4 projetos conceituais (todos 'coming-soon')
   'project.copilot.title': 'Curadoria Copilot',
@@ -457,6 +509,19 @@ export const ptBR = {
   'tag.i18n': 'i18n',
   'tag.audio': 'Audio API',
   'tag.darkMode': 'Modo escuro',
+  'tag.java': 'Java',
+  'tag.springBoot': 'Spring Boot',
+  'tag.openfeign': 'OpenFeign',
+  'tag.designPatterns': 'Design Patterns',
+  'tag.swagger': 'Swagger',
+  'tag.springAi': 'Spring AI',
+  'tag.voice': 'Voz',
+  'tag.functionCalling': 'Function Calling',
+  'tag.nextjs': 'Next.js',
+  'tag.prisma': 'Prisma',
+  'tag.genai': 'IA Generativa',
+  'tag.ats': 'ATS',
+  'tag.saas': 'SaaS',
 
   // Serviços
   'services.page.title': 'Serviços e soluções sob medida',
